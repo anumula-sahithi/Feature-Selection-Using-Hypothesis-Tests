@@ -1,0 +1,841 @@
+Part,b_rep,beta_tested,n,sigma_eta,Test,Hypothesis,Rejection (%),MC 95% CI low (%),MC 95% CI high (%)
+Part 2: X2 = X1 + eta,1.0,0.0,100,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,5.8999999999999995,4.43958296914888,7.36041703085112
+Part 2: X2 = X1 + eta,1.0,0.0,100,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 2: X2 = X1 + eta,1.0,0.0,100,1.0,Score,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 2: X2 = X1 + eta,1.0,0.0,100,1.0,F,Individual: H0 beta_tested = 0 given all other features,4.8,3.4750631954693088,6.124936804530692
+Part 2: X2 = X1 + eta,1.0,0.0,100,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 2: X2 = X1 + eta,1.0,0.0,100,1.0,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,100,1.0,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.5,Score,Individual: H0 beta_tested = 0 given all other features,4.5,3.2151157250553646,5.784884274944635
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.5,F,Individual: H0 beta_tested = 0 given all other features,4.1000000000000005,2.870984660795481,5.32901533920452
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,4.1000000000000005,2.870984660795481,5.32901533920452
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.5,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.5,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.2,Score,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.2,F,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.2,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.2,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.1,Score,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.1,F,Individual: H0 beta_tested = 0 given all other features,4.9,3.562036179861354,6.2379638201386465
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.1,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.1,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,6.6000000000000005,5.0611316157643635,8.138868384235638
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,6.6000000000000005,5.0611316157643635,8.138868384235638
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.05,Score,Individual: H0 beta_tested = 0 given all other features,6.6000000000000005,5.0611316157643635,8.138868384235638
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.05,F,Individual: H0 beta_tested = 0 given all other features,6.1,4.616615335120387,7.583384664879612
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,6.2,4.705302406504915,7.694697593495086
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.05,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,100,0.05,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,500,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,1.0,0.0,500,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,1.0,0.0,500,1.0,Score,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,1.0,0.0,500,1.0,F,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,1.0,0.0,500,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,5.7,4.263024559708831,7.136975440291169
+Part 2: X2 = X1 + eta,1.0,0.0,500,1.0,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,500,1.0,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,4.1000000000000005,2.870984660795481,5.32901533920452
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,4.1000000000000005,2.870984660795481,5.32901533920452
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.5,Score,Individual: H0 beta_tested = 0 given all other features,4.1000000000000005,2.870984660795481,5.32901533920452
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.5,F,Individual: H0 beta_tested = 0 given all other features,4.1000000000000005,2.870984660795481,5.32901533920452
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,4.2,2.95673567733969,5.443264322660311
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.5,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.5,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,5.7,4.263024559708831,7.136975440291169
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,5.7,4.263024559708831,7.136975440291169
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.2,Score,Individual: H0 beta_tested = 0 given all other features,5.7,4.263024559708831,7.136975440291169
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.2,F,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.2,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.2,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,4.2,2.95673567733969,5.443264322660311
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,4.3999999999999995,3.128807400902601,5.671192599097399
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.1,Score,Individual: H0 beta_tested = 0 given all other features,4.2,2.95673567733969,5.443264322660311
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.1,F,Individual: H0 beta_tested = 0 given all other features,4.2,2.95673567733969,5.443264322660311
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,4.5,3.2151157250553646,5.784884274944635
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.1,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.1,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,4.7,3.3882488589675255,6.011751141032475
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,4.8,3.4750631954693088,6.124936804530692
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.05,Score,Individual: H0 beta_tested = 0 given all other features,4.7,3.3882488589675255,6.011751141032475
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.05,F,Individual: H0 beta_tested = 0 given all other features,4.6,3.3015980036983925,5.898401996301607
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,4.7,3.3882488589675255,6.011751141032475
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.05,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.0,500,0.05,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,100,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,83.7,81.41064784360292,85.98935215639708
+Part 2: X2 = X1 + eta,1.0,0.3,100,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,84.3,82.04513946861451,86.55486053138549
+Part 2: X2 = X1 + eta,1.0,0.3,100,1.0,Score,Individual: H0 beta_tested = 0 given all other features,83.5,81.19939912196834,85.80060087803164
+Part 2: X2 = X1 + eta,1.0,0.3,100,1.0,F,Individual: H0 beta_tested = 0 given all other features,83.1,80.77726354831202,85.42273645168797
+Part 2: X2 = X1 + eta,1.0,0.3,100,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,81.6,79.19834808850241,84.00165191149758
+Part 2: X2 = X1 + eta,1.0,0.3,100,1.0,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,100,1.0,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,33.5,30.57457278333574,36.42542721666426
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,33.800000000000004,30.86813873179511,36.731861268204895
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.5,Score,Individual: H0 beta_tested = 0 given all other features,32.5,29.596982604254674,35.40301739574533
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.5,F,Individual: H0 beta_tested = 0 given all other features,31.4,28.523376968735736,34.276623031264265
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,29.7,26.8678779941535,32.532122005846496
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.5,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.5,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,8.4,6.680732509468059,10.119267490531943
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,8.6,6.862285620707476,10.337714379292523
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.2,Score,Individual: H0 beta_tested = 0 given all other features,7.8,6.137855284278772,9.462144715721227
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.2,F,Individual: H0 beta_tested = 0 given all other features,7.000000000000001,5.418582408090766,8.581417591909235
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,7.6,5.957524677810957,9.242475322189042
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.2,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.2,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.1,Score,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.1,F,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.1,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.1,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,7.000000000000001,5.418582408090766,8.581417591909235
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,7.1,5.508183131135996,8.691816868864002
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.05,Score,Individual: H0 beta_tested = 0 given all other features,6.7,5.1503475951039865,8.249652404896015
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.05,F,Individual: H0 beta_tested = 0 given all other features,6.1,4.616615335120387,7.583384664879612
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.05,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,100,0.05,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,500,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,500,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,500,1.0,Score,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,500,1.0,F,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,500,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,500,1.0,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,500,1.0,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,90.2,88.35722471907181,92.0427752809282
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,90.2,88.35722471907181,92.0427752809282
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.5,Score,Individual: H0 beta_tested = 0 given all other features,90.2,88.35722471907181,92.0427752809282
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.5,F,Individual: H0 beta_tested = 0 given all other features,90.2,88.35722471907181,92.0427752809282
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,90.5,88.68263498437986,92.31736501562014
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.5,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.5,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,25.7,22.991573590440385,28.408426409559617
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,25.900000000000002,23.18471726996985,28.615282730030156
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.2,Score,Individual: H0 beta_tested = 0 given all other features,25.6,22.895029570586768,28.304970429413235
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.2,F,Individual: H0 beta_tested = 0 given all other features,25.3,22.605509648189475,27.994490351810526
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,25.1,22.412590544036878,27.787409455963118
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.2,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.2,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,8.3,6.590064277231451,10.00993572276855
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,8.4,6.680732509468059,10.119267490531943
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.1,Score,Individual: H0 beta_tested = 0 given all other features,8.3,6.590064277231451,10.00993572276855
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.1,F,Individual: H0 beta_tested = 0 given all other features,8.200000000000001,6.499469842666706,9.900530157333295
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,8.3,6.590064277231451,10.00993572276855
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.1,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.1,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,8.3,6.590064277231451,10.00993572276855
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,8.3,6.590064277231451,10.00993572276855
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.05,Score,Individual: H0 beta_tested = 0 given all other features,8.3,6.590064277231451,10.00993572276855
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.05,F,Individual: H0 beta_tested = 0 given all other features,8.200000000000001,6.499469842666706,9.900530157333295
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,8.5,6.771473344145368,10.228526655854633
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.05,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,1.0,0.3,500,0.05,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.2,0.0,100,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 2: X2 = X1 + eta,0.2,0.0,100,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 2: X2 = X1 + eta,0.2,0.0,100,1.0,Score,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 2: X2 = X1 + eta,0.2,0.0,100,1.0,F,Individual: H0 beta_tested = 0 given all other features,4.5,3.2151157250553646,5.784884274944635
+Part 2: X2 = X1 + eta,0.2,0.0,100,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,3.8,2.614953462517189,4.985046537482811
+Part 2: X2 = X1 + eta,0.2,0.0,100,1.0,Joint_F,Joint: H0 all group coefficients = 0,37.6,34.59778155624878,40.60221844375122
+Part 2: X2 = X1 + eta,0.2,0.0,100,1.0,Marginal,Marginal: H0 no association with tested feature alone,22.3,19.720004120933524,24.879995879066477
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.5,Score,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.5,F,Individual: H0 beta_tested = 0 given all other features,4.1000000000000005,2.870984660795481,5.32901533920452
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,4.3999999999999995,3.128807400902601,5.671192599097399
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.5,Joint_F,Joint: H0 all group coefficients = 0,37.9,34.893082750722925,40.90691724927707
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.5,Marginal,Marginal: H0 no association with tested feature alone,34.8,31.84763878632712,37.75236121367288
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,6.1,4.616615335120387,7.583384664879612
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.2,Score,Individual: H0 beta_tested = 0 given all other features,5.7,4.263024559708831,7.136975440291169
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.2,F,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.2,Joint_F,Joint: H0 all group coefficients = 0,40.0,36.96358105657339,43.03641894342662
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.2,Marginal,Marginal: H0 no association with tested feature alone,41.5,38.44607721119214,44.55392278880786
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,5.8999999999999995,4.43958296914888,7.36041703085112
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.1,Score,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.1,F,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,4.9,3.562036179861354,6.2379638201386465
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.1,Joint_F,Joint: H0 all group coefficients = 0,39.2,36.17412561794116,42.22587438205885
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.1,Marginal,Marginal: H0 no association with tested feature alone,42.0,38.940892679228135,45.059107320771865
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,6.9,5.329074978237345,8.470925021762657
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,7.199999999999999,5.597875330693644,8.802124669306355
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.05,Score,Individual: H0 beta_tested = 0 given all other features,6.6000000000000005,5.0611316157643635,8.138868384235638
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.05,F,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,6.2,4.705302406504915,7.694697593495086
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.05,Joint_F,Joint: H0 all group coefficients = 0,39.5,36.4700720140571,42.5299279859429
+Part 2: X2 = X1 + eta,0.2,0.0,100,0.05,Marginal,Marginal: H0 no association with tested feature alone,41.6,38.545014451098005,44.65498554890199
+Part 2: X2 = X1 + eta,0.2,0.0,500,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,6.1,4.616615335120387,7.583384664879612
+Part 2: X2 = X1 + eta,0.2,0.0,500,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,6.1,4.616615335120387,7.583384664879612
+Part 2: X2 = X1 + eta,0.2,0.0,500,1.0,Score,Individual: H0 beta_tested = 0 given all other features,6.1,4.616615335120387,7.583384664879612
+Part 2: X2 = X1 + eta,0.2,0.0,500,1.0,F,Individual: H0 beta_tested = 0 given all other features,6.1,4.616615335120387,7.583384664879612
+Part 2: X2 = X1 + eta,0.2,0.0,500,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,6.1,4.616615335120387,7.583384664879612
+Part 2: X2 = X1 + eta,0.2,0.0,500,1.0,Joint_F,Joint: H0 all group coefficients = 0,98.1,97.25381099983514,98.94618900016485
+Part 2: X2 = X1 + eta,0.2,0.0,500,1.0,Marginal,Marginal: H0 no association with tested feature alone,79.5,76.99783142054737,82.00216857945264
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,3.5999999999999996,2.445362020371753,4.754637979628247
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,3.6999999999999997,2.530042523849691,4.869957476150309
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.5,Score,Individual: H0 beta_tested = 0 given all other features,3.5999999999999996,2.445362020371753,4.754637979628247
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.5,F,Individual: H0 beta_tested = 0 given all other features,3.5999999999999996,2.445362020371753,4.754637979628247
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,3.6999999999999997,2.530042523849691,4.869957476150309
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.5,Joint_F,Joint: H0 all group coefficients = 0,97.6,96.65139239724742,98.54860760275258
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.5,Marginal,Marginal: H0 no association with tested feature alone,93.30000000000001,91.75034759510399,94.84965240489602
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.2,Score,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.2,F,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.2,Joint_F,Joint: H0 all group coefficients = 0,98.3,97.49876983581494,99.10123016418505
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.2,Marginal,Marginal: H0 no association with tested feature alone,96.89999999999999,95.82576621538884,97.97423378461116
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,4.7,3.3882488589675255,6.011751141032475
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,4.7,3.3882488589675255,6.011751141032475
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.1,Score,Individual: H0 beta_tested = 0 given all other features,4.7,3.3882488589675255,6.011751141032475
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.1,F,Individual: H0 beta_tested = 0 given all other features,4.6,3.3015980036983925,5.898401996301607
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,4.7,3.3882488589675255,6.011751141032475
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.1,Joint_F,Joint: H0 all group coefficients = 0,98.4,97.6222972907338,99.1777027092662
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.1,Marginal,Marginal: H0 no association with tested feature alone,97.39999999999999,96.41367004303834,98.38632995696166
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,4.2,2.95673567733969,5.443264322660311
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,4.2,2.95673567733969,5.443264322660311
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.05,Score,Individual: H0 beta_tested = 0 given all other features,4.2,2.95673567733969,5.443264322660311
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.05,F,Individual: H0 beta_tested = 0 given all other features,4.2,2.95673567733969,5.443264322660311
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,3.8,2.614953462517189,4.985046537482811
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.05,Joint_F,Joint: H0 all group coefficients = 0,98.2,97.37596042813466,99.02403957186533
+Part 2: X2 = X1 + eta,0.2,0.0,500,0.05,Marginal,Marginal: H0 no association with tested feature alone,98.1,97.25381099983514,98.94618900016485
+Part 2: X2 = X1 + eta,0.2,0.3,100,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,83.8,81.51631821481188,86.08368178518812
+Part 2: X2 = X1 + eta,0.2,0.3,100,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,84.2,81.93931183574557,86.46068816425442
+Part 2: X2 = X1 + eta,0.2,0.3,100,1.0,Score,Individual: H0 beta_tested = 0 given all other features,82.89999999999999,80.56637326378016,85.23362673621982
+Part 2: X2 = X1 + eta,0.2,0.3,100,1.0,F,Individual: H0 beta_tested = 0 given all other features,81.39999999999999,78.98829187835675,83.81170812164325
+Part 2: X2 = X1 + eta,0.2,0.3,100,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,80.5,78.04432257818745,82.95567742181257
+Part 2: X2 = X1 + eta,0.2,0.3,100,1.0,Joint_F,Joint: H0 all group coefficients = 0,99.8,99.5230914663648,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,100,1.0,Marginal,Marginal: H0 no association with tested feature alone,99.7,99.36102764714508,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,33.800000000000004,30.86813873179511,36.731861268204895
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,35.0,32.04371178671632,37.95628821328367
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.5,Score,Individual: H0 beta_tested = 0 given all other features,33.1,30.183357988370872,36.01664201162913
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.5,F,Individual: H0 beta_tested = 0 given all other features,31.6,28.71844002248782,34.481559977512184
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,31.4,28.523376968735736,34.276623031264265
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.5,Joint_F,Joint: H0 all group coefficients = 0,99.8,99.5230914663648,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.5,Marginal,Marginal: H0 no association with tested feature alone,99.3,98.78325091582084,99.81674908417915
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,10.0,8.140580735820993,11.859419264179008
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,10.2,8.324166335732295,12.075833664267703
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.2,Score,Individual: H0 beta_tested = 0 given all other features,9.6,7.774104563782472,11.425895436217528
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.2,F,Individual: H0 beta_tested = 0 given all other features,8.799999999999999,7.044120022324988,10.555879977675012
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,8.4,6.680732509468059,10.119267490531943
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.2,Joint_F,Joint: H0 all group coefficients = 0,99.6,99.20878478557194,99.99121521442807
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.2,Marginal,Marginal: H0 no association with tested feature alone,99.5,99.06282772274537,99.93717227725463
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,6.2,4.705302406504915,7.694697593495086
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.1,Score,Individual: H0 beta_tested = 0 given all other features,5.8999999999999995,4.43958296914888,7.36041703085112
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.1,F,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,6.2,4.705302406504915,7.694697593495086
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.1,Joint_F,Joint: H0 all group coefficients = 0,99.2,98.64785022321837,99.75214977678164
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.1,Marginal,Marginal: H0 no association with tested feature alone,99.1,98.51465198044241,99.6853480195576
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.05,Score,Individual: H0 beta_tested = 0 given all other features,4.6,3.3015980036983925,5.898401996301607
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.05,F,Individual: H0 beta_tested = 0 given all other features,4.1000000000000005,2.870984660795481,5.32901533920452
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,4.5,3.2151157250553646,5.784884274944635
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.05,Joint_F,Joint: H0 all group coefficients = 0,98.8,98.12512216216562,99.47487783783437
+Part 2: X2 = X1 + eta,0.2,0.3,100,0.05,Marginal,Marginal: H0 no association with tested feature alone,98.5,97.74661006112372,99.25338993887628
+Part 2: X2 = X1 + eta,0.2,0.3,500,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,500,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,500,1.0,Score,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,500,1.0,F,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,500,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,500,1.0,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,500,1.0,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,89.9,88.03234521819475,91.76765478180525
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,90.10000000000001,88.24887364450721,91.95112635549279
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.5,Score,Individual: H0 beta_tested = 0 given all other features,89.9,88.03234521819475,91.76765478180525
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.5,F,Individual: H0 beta_tested = 0 given all other features,89.8,87.9241663357323,91.6758336642677
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,89.0,87.06068919458484,90.93931080541516
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.5,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.5,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,25.6,22.895029570586768,28.304970429413235
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,25.7,22.991573590440385,28.408426409559617
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.2,Score,Individual: H0 beta_tested = 0 given all other features,25.6,22.895029570586768,28.304970429413235
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.2,F,Individual: H0 beta_tested = 0 given all other features,25.6,22.895029570586768,28.304970429413235
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,25.6,22.895029570586768,28.304970429413235
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.2,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.2,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,11.200000000000001,9.245338470220483,13.154661529779515
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,11.200000000000001,9.245338470220483,13.154661529779515
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.1,Score,Individual: H0 beta_tested = 0 given all other features,11.0,9.060689194584839,12.939310805415161
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.1,F,Individual: H0 beta_tested = 0 given all other features,10.9,8.968440137091267,12.831559862908732
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,10.9,8.968440137091267,12.831559862908732
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.1,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.1,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.05,Score,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.05,F,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.05,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.2,0.3,500,0.05,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.0,0.0,100,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 2: X2 = X1 + eta,0.0,0.0,100,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,5.8999999999999995,4.43958296914888,7.36041703085112
+Part 2: X2 = X1 + eta,0.0,0.0,100,1.0,Score,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,0.0,0.0,100,1.0,F,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 2: X2 = X1 + eta,0.0,0.0,100,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 2: X2 = X1 + eta,0.0,0.0,100,1.0,Joint_F,Joint: H0 all group coefficients = 0,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,0.0,0.0,100,1.0,Marginal,Marginal: H0 no association with tested feature alone,4.3,3.0426787140909446,5.557321285909055
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,4.6,3.3015980036983925,5.898401996301607
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.5,Score,Individual: H0 beta_tested = 0 given all other features,4.3999999999999995,3.128807400902601,5.671192599097399
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.5,F,Individual: H0 beta_tested = 0 given all other features,3.8,2.614953462517189,4.985046537482811
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,4.0,2.7854324226293543,5.214567577370646
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.5,Joint_F,Joint: H0 all group coefficients = 0,4.5,3.2151157250553646,5.784884274944635
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.5,Marginal,Marginal: H0 no association with tested feature alone,4.8,3.4750631954693088,6.124936804530692
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.2,Score,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.2,F,Individual: H0 beta_tested = 0 given all other features,4.5,3.2151157250553646,5.784884274944635
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,4.2,2.95673567733969,5.443264322660311
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.2,Joint_F,Joint: H0 all group coefficients = 0,5.2,3.8238622394542037,6.576137760545795
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.2,Marginal,Marginal: H0 no association with tested feature alone,4.5,3.2151157250553646,5.784884274944635
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,6.1,4.616615335120387,7.583384664879612
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,6.2,4.705302406504915,7.694697593495086
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.1,Score,Individual: H0 beta_tested = 0 given all other features,6.1,4.616615335120387,7.583384664879612
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.1,F,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.1,Joint_F,Joint: H0 all group coefficients = 0,4.5,3.2151157250553646,5.784884274944635
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.1,Marginal,Marginal: H0 no association with tested feature alone,5.7,4.263024559708831,7.136975440291169
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,4.9,3.562036179861354,6.2379638201386465
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.05,Score,Individual: H0 beta_tested = 0 given all other features,4.5,3.2151157250553646,5.784884274944635
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.05,F,Individual: H0 beta_tested = 0 given all other features,4.2,2.95673567733969,5.443264322660311
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,4.5,3.2151157250553646,5.784884274944635
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.05,Joint_F,Joint: H0 all group coefficients = 0,4.3,3.0426787140909446,5.557321285909055
+Part 2: X2 = X1 + eta,0.0,0.0,100,0.05,Marginal,Marginal: H0 no association with tested feature alone,5.3,3.9114261071156493,6.68857389288435
+Part 2: X2 = X1 + eta,0.0,0.0,500,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,7.000000000000001,5.418582408090766,8.581417591909235
+Part 2: X2 = X1 + eta,0.0,0.0,500,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,7.1,5.508183131135996,8.691816868864002
+Part 2: X2 = X1 + eta,0.0,0.0,500,1.0,Score,Individual: H0 beta_tested = 0 given all other features,6.800000000000001,5.239662723639533,8.360337276360468
+Part 2: X2 = X1 + eta,0.0,0.0,500,1.0,F,Individual: H0 beta_tested = 0 given all other features,6.800000000000001,5.239662723639533,8.360337276360468
+Part 2: X2 = X1 + eta,0.0,0.0,500,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,6.9,5.329074978237345,8.470925021762657
+Part 2: X2 = X1 + eta,0.0,0.0,500,1.0,Joint_F,Joint: H0 all group coefficients = 0,6.2,4.705302406504915,7.694697593495086
+Part 2: X2 = X1 + eta,0.0,0.0,500,1.0,Marginal,Marginal: H0 no association with tested feature alone,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,3.3000000000000003,2.1927994869943386,4.4072005130056615
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,3.4000000000000004,2.2767301731106637,4.5232698268893365
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.5,Score,Individual: H0 beta_tested = 0 given all other features,3.2,2.1091406983483156,4.290859301651684
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.5,F,Individual: H0 beta_tested = 0 given all other features,3.1,2.0257662153888476,4.174233784611152
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,3.1,2.0257662153888476,4.174233784611152
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.5,Joint_F,Joint: H0 all group coefficients = 0,3.4000000000000004,2.2767301731106637,4.5232698268893365
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.5,Marginal,Marginal: H0 no association with tested feature alone,5.2,3.8238622394542037,6.576137760545795
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,5.8999999999999995,4.43958296914888,7.36041703085112
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,5.8999999999999995,4.43958296914888,7.36041703085112
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.2,Score,Individual: H0 beta_tested = 0 given all other features,5.8999999999999995,4.43958296914888,7.36041703085112
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.2,F,Individual: H0 beta_tested = 0 given all other features,5.8999999999999995,4.43958296914888,7.36041703085112
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.2,Joint_F,Joint: H0 all group coefficients = 0,4.7,3.3882488589675255,6.011751141032475
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.2,Marginal,Marginal: H0 no association with tested feature alone,3.8,2.614953462517189,4.985046537482811
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,4.7,3.3882488589675255,6.011751141032475
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,4.7,3.3882488589675255,6.011751141032475
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.1,Score,Individual: H0 beta_tested = 0 given all other features,4.7,3.3882488589675255,6.011751141032475
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.1,F,Individual: H0 beta_tested = 0 given all other features,4.7,3.3882488589675255,6.011751141032475
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.1,Joint_F,Joint: H0 all group coefficients = 0,5.0,3.6491632222951584,6.350836777704842
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.1,Marginal,Marginal: H0 no association with tested feature alone,5.5,4.0869636947339245,6.9130363052660755
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.05,Score,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.05,F,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.05,Joint_F,Joint: H0 all group coefficients = 0,5.8999999999999995,4.43958296914888,7.36041703085112
+Part 2: X2 = X1 + eta,0.0,0.0,500,0.05,Marginal,Marginal: H0 no association with tested feature alone,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,0.0,0.3,100,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,84.1,81.833516136391,86.366483863609
+Part 2: X2 = X1 + eta,0.0,0.3,100,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,84.3,82.04513946861451,86.55486053138549
+Part 2: X2 = X1 + eta,0.0,0.3,100,1.0,Score,Individual: H0 beta_tested = 0 given all other features,83.7,81.41064784360292,85.98935215639708
+Part 2: X2 = X1 + eta,0.0,0.3,100,1.0,F,Individual: H0 beta_tested = 0 given all other features,82.3,79.93439286101854,84.66560713898144
+Part 2: X2 = X1 + eta,0.0,0.3,100,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,82.1,79.723957714181,84.47604228581899
+Part 2: X2 = X1 + eta,0.0,0.3,100,1.0,Joint_F,Joint: H0 all group coefficients = 0,96.5,95.36092124943004,97.63907875056995
+Part 2: X2 = X1 + eta,0.0,0.3,100,1.0,Marginal,Marginal: H0 no association with tested feature alone,96.2,95.01495346251718,97.38504653748281
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,34.4,31.455665062531097,37.3443349374689
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,34.599999999999994,31.65162313399389,37.54837686600611
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.5,Score,Individual: H0 beta_tested = 0 given all other features,33.4,30.47674689703406,36.32325310296594
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.5,F,Individual: H0 beta_tested = 0 given all other features,32.2,29.303998022100124,35.096001977899874
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,30.0,27.15969015774687,32.84030984225313
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.5,Joint_F,Joint: H0 all group coefficients = 0,82.19999999999999,79.82916144455173,84.57083855544826
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.5,Marginal,Marginal: H0 no association with tested feature alone,81.3,78.88330330906007,83.71669669093991
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,10.299999999999999,8.416043350817223,12.183956649182777
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,10.7,8.784096240412897,12.615903759587106
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.2,Score,Individual: H0 beta_tested = 0 given all other features,10.0,8.140580735820993,11.859419264179008
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.2,F,Individual: H0 beta_tested = 0 given all other features,9.4,7.5912268732646435,11.208773126735357
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,9.3,7.49988111059297,11.10011888940703
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.2,Joint_F,Joint: H0 all group coefficients = 0,77.3,74.70367684291806,79.89632315708195
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.2,Marginal,Marginal: H0 no association with tested feature alone,76.6,73.97591206244913,79.22408793755088
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,7.1,5.508183131135996,8.691816868864002
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,7.3,5.687657252318849,8.91234274768115
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.1,Score,Individual: H0 beta_tested = 0 given all other features,6.4,4.883005582080145,7.916994417919855
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.1,F,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,6.2,4.705302406504915,7.694697593495086
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.1,Joint_F,Joint: H0 all group coefficients = 0,74.8,72.10904062906926,77.49095937093074
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.1,Marginal,Marginal: H0 no association with tested feature alone,74.5,71.79850419211874,77.20149580788126
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.05,Score,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.05,F,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.05,Joint_F,Joint: H0 all group coefficients = 0,70.89999999999999,68.08469349732573,73.71530650267427
+Part 2: X2 = X1 + eta,0.0,0.3,100,0.05,Marginal,Marginal: H0 no association with tested feature alone,74.4,71.69502957058677,77.10497042941323
+Part 2: X2 = X1 + eta,0.0,0.3,500,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.0,0.3,500,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.0,0.3,500,1.0,Score,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.0,0.3,500,1.0,F,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.0,0.3,500,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.0,0.3,500,1.0,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.0,0.3,500,1.0,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,92.30000000000001,90.64764908811718,93.95235091188283
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,92.30000000000001,90.64764908811718,93.95235091188283
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.5,Score,Individual: H0 beta_tested = 0 given all other features,92.30000000000001,90.64764908811718,93.95235091188283
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.5,F,Individual: H0 beta_tested = 0 given all other features,92.30000000000001,90.64764908811718,93.95235091188283
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,91.9,90.20895043715448,93.59104956284551
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.5,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.5,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,27.3,24.538757175473336,30.06124282452667
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,27.6,24.82936130395896,30.37063869604104
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.2,Score,Individual: H0 beta_tested = 0 given all other features,27.0,24.248310773361208,29.751689226638796
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.2,F,Individual: H0 beta_tested = 0 given all other features,26.700000000000003,23.958023746273504,29.441976253726498
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,26.8,24.054768276447327,29.54523172355268
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.2,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.2,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,11.200000000000001,9.245338470220483,13.154661529779515
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,11.4,9.430185373188635,13.369814626811365
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.1,Score,Individual: H0 beta_tested = 0 given all other features,10.9,8.968440137091267,12.831559862908732
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.1,F,Individual: H0 beta_tested = 0 given all other features,10.7,8.784096240412897,12.615903759587106
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,10.7,8.784096240412897,12.615903759587106
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.1,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.1,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,7.199999999999999,5.597875330693644,8.802124669306355
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,7.199999999999999,5.597875330693644,8.802124669306355
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.05,Score,Individual: H0 beta_tested = 0 given all other features,7.199999999999999,5.597875330693644,8.802124669306355
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.05,F,Individual: H0 beta_tested = 0 given all other features,6.9,5.329074978237345,8.470925021762657
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,6.7,5.1503475951039865,8.249652404896015
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.05,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 2: X2 = X1 + eta,0.0,0.3,500,0.05,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,7.3,5.687657252318849,8.91234274768115
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,7.3999999999999995,5.77752720084434,9.02247279915566
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,1.0,Score,Individual: H0 beta_tested = 0 given all other features,6.800000000000001,5.239662723639533,8.360337276360468
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,1.0,F,Individual: H0 beta_tested = 0 given all other features,6.3,4.794099971445647,7.805900028554352
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,6.5,4.972016884910046,8.027983115089954
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,1.0,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,1.0,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,6.1,4.616615335120387,7.583384664879612
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,6.6000000000000005,5.0611316157643635,8.138868384235638
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.5,Score,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.5,F,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.5,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.5,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.2,Score,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.2,F,Individual: H0 beta_tested = 0 given all other features,4.3,3.0426787140909446,5.557321285909055
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,4.9,3.562036179861354,6.2379638201386465
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.2,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.2,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,4.9,3.562036179861354,6.2379638201386465
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.1,Score,Individual: H0 beta_tested = 0 given all other features,4.6,3.3015980036983925,5.898401996301607
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.1,F,Individual: H0 beta_tested = 0 given all other features,4.3999999999999995,3.128807400902601,5.671192599097399
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.1,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.1,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.05,Score,Individual: H0 beta_tested = 0 given all other features,4.9,3.562036179861354,6.2379638201386465
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.05,F,Individual: H0 beta_tested = 0 given all other features,4.2,2.95673567733969,5.443264322660311
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,4.3,3.0426787140909446,5.557321285909055
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.05,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,100,0.05,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,1.0,Score,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,1.0,F,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,1.0,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,1.0,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.5,Score,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.5,F,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,4.5,3.2151157250553646,5.784884274944635
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.5,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.5,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,4.9,3.562036179861354,6.2379638201386465
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.2,Score,Individual: H0 beta_tested = 0 given all other features,4.9,3.562036179861354,6.2379638201386465
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.2,F,Individual: H0 beta_tested = 0 given all other features,4.9,3.562036179861354,6.2379638201386465
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.2,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.2,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.1,Score,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.1,F,Individual: H0 beta_tested = 0 given all other features,4.7,3.3882488589675255,6.011751141032475
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,4.9,3.562036179861354,6.2379638201386465
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.1,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.1,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.05,Score,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.05,F,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.05,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.0,500,0.05,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,83.1,80.77726354831202,85.42273645168797
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,83.39999999999999,81.09382032269816,85.70617967730183
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,1.0,Score,Individual: H0 beta_tested = 0 given all other features,82.8,80.46097177101258,85.13902822898741
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,1.0,F,Individual: H0 beta_tested = 0 given all other features,82.19999999999999,79.82916144455173,84.57083855544826
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,80.5,78.04432257818745,82.95567742181257
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,1.0,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,1.0,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,34.1,31.16183644022325,37.038163559776756
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,34.9,31.945668132385936,37.85433186761406
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.5,Score,Individual: H0 beta_tested = 0 given all other features,33.7,30.77026873314292,36.629731266857085
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.5,F,Individual: H0 beta_tested = 0 given all other features,32.1,29.206366826289138,34.99363317371086
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,31.5,28.620900765864434,34.379099234135566
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.5,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.5,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,7.5,5.867483537602148,9.132516462397852
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,8.1,6.408950437154487,9.791049562845513
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.2,Score,Individual: H0 beta_tested = 0 given all other features,7.000000000000001,5.418582408090766,8.581417591909235
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.2,F,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,6.4,4.883005582080145,7.916994417919855
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.2,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.2,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,5.8999999999999995,4.43958296914888,7.36041703085112
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,6.3,4.794099971445647,7.805900028554352
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.1,Score,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.1,F,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.1,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.1,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,4.9,3.562036179861354,6.2379638201386465
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.05,Score,Individual: H0 beta_tested = 0 given all other features,4.5,3.2151157250553646,5.784884274944635
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.05,F,Individual: H0 beta_tested = 0 given all other features,4.3999999999999995,3.128807400902601,5.671192599097399
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,4.1000000000000005,2.870984660795481,5.32901533920452
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.05,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,100,0.05,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,1.0,Score,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,1.0,F,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,1.0,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,1.0,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,91.0,89.2262270720298,92.77377292797021
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,91.10000000000001,89.3351399874211,92.86486001257892
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.5,Score,Individual: H0 beta_tested = 0 given all other features,91.0,89.2262270720298,92.77377292797021
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.5,F,Individual: H0 beta_tested = 0 given all other features,90.8,89.00859859997821,92.5914014000218
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,90.7,88.89988111059297,92.50011888940703
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.5,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.5,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,27.0,24.248310773361208,29.751689226638796
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,27.200000000000003,24.441924102567157,29.958075897432845
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.2,Score,Individual: H0 beta_tested = 0 given all other features,26.900000000000002,24.151530639792394,29.648469360207606
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.2,F,Individual: H0 beta_tested = 0 given all other features,26.6,23.86129711286529,29.33870288713471
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,26.200000000000003,23.474570841867287,28.925429158132715
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.2,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.2,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,12.0,9.985867531665308,14.014132468334692
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,12.2,10.17146154682737,14.228538453172629
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.1,Score,Individual: H0 beta_tested = 0 given all other features,11.899999999999999,9.893138015707109,13.90686198429289
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.1,F,Individual: H0 beta_tested = 0 given all other features,11.700000000000001,9.707816430145053,13.692183569854949
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,11.899999999999999,9.893138015707109,13.90686198429289
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.1,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.1,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,5.7,4.263024559708831,7.136975440291169
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.05,Score,Individual: H0 beta_tested = 0 given all other features,5.7,4.263024559708831,7.136975440291169
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.05,F,Individual: H0 beta_tested = 0 given all other features,5.7,4.263024559708831,7.136975440291169
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,5.7,4.263024559708831,7.136975440291169
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.05,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,1.0,0.3,500,0.05,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,1.0,Score,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,1.0,F,Individual: H0 beta_tested = 0 given all other features,4.9,3.562036179861354,6.2379638201386465
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,4.3999999999999995,3.128807400902601,5.671192599097399
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,1.0,Joint_F,Joint: H0 all group coefficients = 0,61.5,58.48405099512608,64.51594900487392
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,1.0,Marginal,Marginal: H0 no association with tested feature alone,60.099999999999994,57.06485282333789,63.13514717666211
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,6.2,4.705302406504915,7.694697593495086
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,6.4,4.883005582080145,7.916994417919855
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.5,Score,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.5,F,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,4.7,3.3882488589675255,6.011751141032475
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.5,Joint_F,Joint: H0 all group coefficients = 0,62.1,59.09308275072293,65.10691724927707
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.5,Marginal,Marginal: H0 no association with tested feature alone,72.89999999999999,70.14510861484521,75.65489138515477
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,5.7,4.263024559708831,7.136975440291169
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,6.6000000000000005,5.0611316157643635,8.138868384235638
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.2,Score,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.2,F,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.2,Joint_F,Joint: H0 all group coefficients = 0,63.5,60.516064947087486,66.48393505291251
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.2,Marginal,Marginal: H0 no association with tested feature alone,78.10000000000001,75.53667516221607,80.66332483778393
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,6.4,4.883005582080145,7.916994417919855
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,6.7,5.1503475951039865,8.249652404896015
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.1,Score,Individual: H0 beta_tested = 0 given all other features,6.1,4.616615335120387,7.583384664879612
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.1,F,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.1,Joint_F,Joint: H0 all group coefficients = 0,59.5,56.45741958199951,62.54258041800048
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.1,Marginal,Marginal: H0 no association with tested feature alone,77.3,74.70367684291806,79.89632315708195
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,4.9,3.562036179861354,6.2379638201386465
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.05,Score,Individual: H0 beta_tested = 0 given all other features,4.7,3.3882488589675255,6.011751141032475
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.05,F,Individual: H0 beta_tested = 0 given all other features,4.0,2.7854324226293543,5.214567577370646
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,4.3999999999999995,3.128807400902601,5.671192599097399
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.05,Joint_F,Joint: H0 all group coefficients = 0,62.7,59.702603073331794,65.6973969266682
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,100,0.05,Marginal,Marginal: H0 no association with tested feature alone,79.7,77.20693701323052,82.19306298676949
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,1.0,Score,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,1.0,F,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,1.0,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,1.0,Marginal,Marginal: H0 no association with tested feature alone,99.7,99.36102764714508,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.5,Score,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.5,F,Individual: H0 beta_tested = 0 given all other features,4.9,3.562036179861354,6.2379638201386465
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,4.8,3.4750631954693088,6.124936804530692
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.5,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.5,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.2,Score,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.2,F,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.2,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.2,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.1,Score,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.1,F,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,5.1,3.736439959517733,6.463560040482267
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.1,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.1,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.05,Score,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.05,F,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,6.1,4.616615335120387,7.583384664879612
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.05,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.0,500,0.05,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,83.3,80.98827160418875,85.61172839581124
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,83.89999999999999,81.6220195646143,86.17798043538569
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,1.0,Score,Individual: H0 beta_tested = 0 given all other features,82.5,80.1449394912232,84.85506050877679
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,1.0,F,Individual: H0 beta_tested = 0 given all other features,82.1,79.723957714181,84.47604228581899
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,80.60000000000001,78.14910640296239,83.05089359703763
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,1.0,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,1.0,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,31.8,28.913564756312727,34.68643524368728
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,32.300000000000004,29.401644408289417,35.19835559171058
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.5,Score,Individual: H0 beta_tested = 0 given all other features,31.5,28.620900765864434,34.379099234135566
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.5,F,Individual: H0 beta_tested = 0 given all other features,30.7,27.84114666063472,33.55885333936528
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,29.099999999999998,26.284693497325733,31.915306502674262
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.5,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.5,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,9.8,7.957224719071802,11.642775280928198
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,10.2,8.324166335732295,12.075833664267703
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.2,Score,Individual: H0 beta_tested = 0 given all other features,9.0,7.2262270720297925,10.773772927970207
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.2,F,Individual: H0 beta_tested = 0 given all other features,8.3,6.590064277231451,10.00993572276855
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,8.3,6.590064277231451,10.00993572276855
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.2,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.2,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,6.3,4.794099971445647,7.805900028554352
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,6.5,4.972016884910046,8.027983115089954
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.1,Score,Individual: H0 beta_tested = 0 given all other features,6.1,4.616615335120387,7.583384664879612
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.1,F,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.1,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.1,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,6.2,4.705302406504915,7.694697593495086
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.05,Score,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.05,F,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.05,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,100,0.05,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,1.0,Score,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,1.0,F,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,1.0,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,1.0,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,91.5,89.77147334414536,93.22852665585464
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,91.5,89.77147334414536,93.22852665585464
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.5,Score,Individual: H0 beta_tested = 0 given all other features,91.5,89.77147334414536,93.22852665585464
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.5,F,Individual: H0 beta_tested = 0 given all other features,91.4,89.66228562070748,93.13771437929252
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,91.2,89.444120022325,92.95587997767501
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.5,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.5,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,26.8,24.054768276447327,29.54523172355268
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,26.8,24.054768276447327,29.54523172355268
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.2,Score,Individual: H0 beta_tested = 0 given all other features,26.700000000000003,23.958023746273504,29.441976253726498
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.2,F,Individual: H0 beta_tested = 0 given all other features,26.200000000000003,23.474570841867287,28.925429158132715
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,26.200000000000003,23.474570841867287,28.925429158132715
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.2,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.2,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,9.5,7.682634984379858,11.317365015620142
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,9.6,7.774104563782472,11.425895436217528
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.1,Score,Individual: H0 beta_tested = 0 given all other features,9.4,7.5912268732646435,11.208773126735357
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.1,F,Individual: H0 beta_tested = 0 given all other features,9.1,7.317380269378799,10.8826197306212
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,9.700000000000001,7.865634753927125,11.534365246072875
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.1,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.1,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,6.2,4.705302406504915,7.694697593495086
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,6.2,4.705302406504915,7.694697593495086
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.05,Score,Individual: H0 beta_tested = 0 given all other features,6.2,4.705302406504915,7.694697593495086
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.05,F,Individual: H0 beta_tested = 0 given all other features,6.1,4.616615335120387,7.583384664879612
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,5.8999999999999995,4.43958296914888,7.36041703085112
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.05,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.2,0.3,500,0.05,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,3.9,2.70008614309193,5.09991385690807
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,4.1000000000000005,2.870984660795481,5.32901533920452
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,1.0,Score,Individual: H0 beta_tested = 0 given all other features,3.6999999999999997,2.530042523849691,4.869957476150309
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,1.0,F,Individual: H0 beta_tested = 0 given all other features,3.5000000000000004,2.3609212494300493,4.639078750569952
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,3.5000000000000004,2.3609212494300493,4.639078750569952
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,1.0,Joint_F,Joint: H0 all group coefficients = 0,4.2,2.95673567733969,5.443264322660311
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,1.0,Marginal,Marginal: H0 no association with tested feature alone,3.8,2.614953462517189,4.985046537482811
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,5.7,4.263024559708831,7.136975440291169
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.5,Score,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.5,F,Individual: H0 beta_tested = 0 given all other features,4.5,3.2151157250553646,5.784884274944635
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.5,Joint_F,Joint: H0 all group coefficients = 0,4.5,3.2151157250553646,5.784884274944635
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.5,Marginal,Marginal: H0 no association with tested feature alone,5.1,3.736439959517733,6.463560040482267
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,5.0,3.6491632222951584,6.350836777704842
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.2,Score,Individual: H0 beta_tested = 0 given all other features,4.8,3.4750631954693088,6.124936804530692
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.2,F,Individual: H0 beta_tested = 0 given all other features,4.3,3.0426787140909446,5.557321285909055
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,4.6,3.3015980036983925,5.898401996301607
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.2,Joint_F,Joint: H0 all group coefficients = 0,5.800000000000001,4.35124309285512,7.24875690714488
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.2,Marginal,Marginal: H0 no association with tested feature alone,6.3,4.794099971445647,7.805900028554352
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,5.7,4.263024559708831,7.136975440291169
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.1,Score,Individual: H0 beta_tested = 0 given all other features,5.4,3.999127791695474,6.800872208304526
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.1,F,Individual: H0 beta_tested = 0 given all other features,5.2,3.8238622394542037,6.576137760545795
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,5.3,3.9114261071156493,6.68857389288435
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.1,Joint_F,Joint: H0 all group coefficients = 0,3.9,2.70008614309193,5.09991385690807
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.1,Marginal,Marginal: H0 no association with tested feature alone,4.3999999999999995,3.128807400902601,5.671192599097399
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,5.8999999999999995,4.43958296914888,7.36041703085112
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,6.2,4.705302406504915,7.694697593495086
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.05,Score,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.05,F,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.05,Joint_F,Joint: H0 all group coefficients = 0,5.0,3.6491632222951584,6.350836777704842
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,100,0.05,Marginal,Marginal: H0 no association with tested feature alone,5.0,3.6491632222951584,6.350836777704842
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,1.0,Score,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,1.0,F,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,1.0,Joint_F,Joint: H0 all group coefficients = 0,5.4,3.999127791695474,6.800872208304526
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,1.0,Marginal,Marginal: H0 no association with tested feature alone,6.2,4.705302406504915,7.694697593495086
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,4.1000000000000005,2.870984660795481,5.32901533920452
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,4.1000000000000005,2.870984660795481,5.32901533920452
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.5,Score,Individual: H0 beta_tested = 0 given all other features,4.1000000000000005,2.870984660795481,5.32901533920452
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.5,F,Individual: H0 beta_tested = 0 given all other features,4.0,2.7854324226293543,5.214567577370646
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,4.2,2.95673567733969,5.443264322660311
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.5,Joint_F,Joint: H0 all group coefficients = 0,4.7,3.3882488589675255,6.011751141032475
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.5,Marginal,Marginal: H0 no association with tested feature alone,5.4,3.999127791695474,6.800872208304526
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,5.7,4.263024559708831,7.136975440291169
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.2,Score,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.2,F,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,6.0,4.528041304927342,7.471958695072657
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.2,Joint_F,Joint: H0 all group coefficients = 0,4.7,3.3882488589675255,6.011751141032475
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.2,Marginal,Marginal: H0 no association with tested feature alone,5.4,3.999127791695474,6.800872208304526
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,5.8999999999999995,4.43958296914888,7.36041703085112
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.1,Score,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.1,F,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,5.5,4.0869636947339245,6.9130363052660755
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.1,Joint_F,Joint: H0 all group coefficients = 0,5.1,3.736439959517733,6.463560040482267
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.1,Marginal,Marginal: H0 no association with tested feature alone,4.6,3.3015980036983925,5.898401996301607
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,4.8,3.4750631954693088,6.124936804530692
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,4.8,3.4750631954693088,6.124936804530692
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.05,Score,Individual: H0 beta_tested = 0 given all other features,4.7,3.3882488589675255,6.011751141032475
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.05,F,Individual: H0 beta_tested = 0 given all other features,4.6,3.3015980036983925,5.898401996301607
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,4.5,3.2151157250553646,5.784884274944635
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.05,Joint_F,Joint: H0 all group coefficients = 0,5.1,3.736439959517733,6.463560040482267
+Part 3: X3 = X1 + X2 + eta,0.0,0.0,500,0.05,Marginal,Marginal: H0 no association with tested feature alone,4.9,3.562036179861354,6.2379638201386465
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,84.39999999999999,82.1509992832371,86.64900071676288
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,84.5,82.25689153182464,86.74310846817535
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,1.0,Score,Individual: H0 beta_tested = 0 given all other features,84.1,81.833516136391,86.366483863609
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,1.0,F,Individual: H0 beta_tested = 0 given all other features,82.69999999999999,80.35559910936718,85.04440089063282
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,81.6,79.19834808850241,84.00165191149758
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,1.0,Joint_F,Joint: H0 all group coefficients = 0,99.3,98.78325091582084,99.81674908417915
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,1.0,Marginal,Marginal: H0 no association with tested feature alone,99.8,99.5230914663648,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,32.7,29.792381122636602,35.6076188773634
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,33.2,30.2811394661615,36.1188605338385
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.5,Score,Individual: H0 beta_tested = 0 given all other features,32.2,29.303998022100124,35.096001977899874
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.5,F,Individual: H0 beta_tested = 0 given all other features,31.2,28.328375913180835,34.07162408681916
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,30.099999999999998,27.256993143870385,32.943006856129614
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.5,Joint_F,Joint: H0 all group coefficients = 0,96.39999999999999,95.24536202037174,97.55463797962824
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.5,Marginal,Marginal: H0 no association with tested feature alone,99.2,98.64785022321837,99.75214977678164
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,10.0,8.140580735820993,11.859419264179008
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,10.2,8.324166335732295,12.075833664267703
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.2,Score,Individual: H0 beta_tested = 0 given all other features,9.8,7.957224719071802,11.642775280928198
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.2,F,Individual: H0 beta_tested = 0 given all other features,9.0,7.2262270720297925,10.773772927970207
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,8.7,6.95316821187614,10.446831788123859
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.2,Joint_F,Joint: H0 all group coefficients = 0,94.8,93.42386223945421,96.17613776054579
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.2,Marginal,Marginal: H0 no association with tested feature alone,98.4,97.6222972907338,99.1777027092662
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,7.7,6.047649088117176,9.352350911882825
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,8.0,6.318507329781066,9.681492670218935
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.1,Score,Individual: H0 beta_tested = 0 given all other features,7.3999999999999995,5.77752720084434,9.02247279915566
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.1,F,Individual: H0 beta_tested = 0 given all other features,6.800000000000001,5.239662723639533,8.360337276360468
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.1,Joint_F,Joint: H0 all group coefficients = 0,93.7,92.19409997144565,95.20590002855435
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.1,Marginal,Marginal: H0 no association with tested feature alone,98.0,97.13227101004979,98.8677289899502
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,6.6000000000000005,5.0611316157643635,8.138868384235638
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,7.199999999999999,5.597875330693644,8.802124669306355
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.05,Score,Individual: H0 beta_tested = 0 given all other features,5.8999999999999995,4.43958296914888,7.36041703085112
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.05,F,Individual: H0 beta_tested = 0 given all other features,5.6000000000000005,4.174930379244579,7.0250696207554215
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,5.800000000000001,4.35124309285512,7.24875690714488
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.05,Joint_F,Joint: H0 all group coefficients = 0,93.10000000000001,91.52907497823735,94.67092502176267
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,100,0.05,Marginal,Marginal: H0 no association with tested feature alone,98.3,97.49876983581494,99.10123016418505
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,1.0,GLRT,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,1.0,Wald,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,1.0,Score,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,1.0,F,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,1.0,HC3,Individual: H0 beta_tested = 0 given all other features,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,1.0,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,1.0,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.5,GLRT,Individual: H0 beta_tested = 0 given all other features,90.60000000000001,88.79122687326465,92.40877312673535
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.5,Wald,Individual: H0 beta_tested = 0 given all other features,90.60000000000001,88.79122687326465,92.40877312673535
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.5,Score,Individual: H0 beta_tested = 0 given all other features,90.60000000000001,88.79122687326465,92.40877312673535
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.5,F,Individual: H0 beta_tested = 0 given all other features,90.4,88.57410456378247,92.22589543621753
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.5,HC3,Individual: H0 beta_tested = 0 given all other features,90.10000000000001,88.24887364450721,91.95112635549279
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.5,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.5,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.2,GLRT,Individual: H0 beta_tested = 0 given all other features,29.099999999999998,26.284693497325733,31.915306502674262
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.2,Wald,Individual: H0 beta_tested = 0 given all other features,29.099999999999998,26.284693497325733,31.915306502674262
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.2,Score,Individual: H0 beta_tested = 0 given all other features,28.999999999999996,26.187553662734164,31.812446337265833
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.2,F,Individual: H0 beta_tested = 0 given all other features,28.799999999999997,25.993323799224427,31.606676200775567
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.2,HC3,Individual: H0 beta_tested = 0 given all other features,27.800000000000004,25.023184223611516,30.57681577638849
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.2,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.2,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.1,GLRT,Individual: H0 beta_tested = 0 given all other features,9.9,8.048873644507214,11.751126355492787
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.1,Wald,Individual: H0 beta_tested = 0 given all other features,10.0,8.140580735820993,11.859419264179008
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.1,Score,Individual: H0 beta_tested = 0 given all other features,9.700000000000001,7.865634753927125,11.534365246072875
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.1,F,Individual: H0 beta_tested = 0 given all other features,9.6,7.774104563782472,11.425895436217528
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.1,HC3,Individual: H0 beta_tested = 0 given all other features,9.5,7.682634984379858,11.317365015620142
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.1,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.1,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.05,GLRT,Individual: H0 beta_tested = 0 given all other features,7.9,6.228141828981896,9.571858171018103
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.05,Wald,Individual: H0 beta_tested = 0 given all other features,7.9,6.228141828981896,9.571858171018103
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.05,Score,Individual: H0 beta_tested = 0 given all other features,7.9,6.228141828981896,9.571858171018103
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.05,F,Individual: H0 beta_tested = 0 given all other features,7.9,6.228141828981896,9.571858171018103
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.05,HC3,Individual: H0 beta_tested = 0 given all other features,7.7,6.047649088117176,9.352350911882825
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.05,Joint_F,Joint: H0 all group coefficients = 0,100.0,100.0,100.0
+Part 3: X3 = X1 + X2 + eta,0.0,0.3,500,0.05,Marginal,Marginal: H0 no association with tested feature alone,100.0,100.0,100.0

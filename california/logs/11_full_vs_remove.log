@@ -1,0 +1,56 @@
+
+=== Full data (n = 37137): statistics ===
+                GLRT      Wald     Score         F      HC3
+feature                                                    
+MedInc     1.544e+04 1.915e+04 1.264e+04 1.915e+04    645.2
+HouseAge       685.9     692.3     679.6     692.1    158.2
+AveRooms       845.8     855.5     836.2     855.3    22.49
+AveBedrms      637.7     643.2     632.3     643.1    34.79
+Population     20.26     20.27     20.26     20.26   0.9109
+AveOccup       147.1     147.4     146.8     147.4 0.005325
+Latitude        4456      4734      4199      4733     3907
+Longitude       4358      4625      4112      4623    855.8
+--- Full data: p-values ---
+              GLRT_p    Wald_p   Score_p       F_p     HC3_p
+feature                                                     
+MedInc      0.00e+00  0.00e+00  0.00e+00  0.00e+00 2.50e-142
+HouseAge   3.41e-151 1.40e-152 7.97e-150 3.72e-151  2.83e-36
+AveRooms   5.93e-186 4.60e-188 7.10e-184 6.61e-186  2.11e-06
+AveBedrms  1.04e-140 6.58e-142 1.59e-139 1.13e-140  3.66e-09
+Population  6.76e-06  6.74e-06  6.78e-06  6.77e-06  3.40e-01
+AveOccup    7.31e-34  6.31e-34  8.47e-34  7.45e-34  9.42e-01
+Latitude    0.00e+00  0.00e+00  0.00e+00  0.00e+00  0.00e+00
+Longitude   0.00e+00  0.00e+00  0.00e+00  0.00e+00 3.95e-188
+
+=== Row 18397 removed (n = 37136): statistics ===
+               GLRT      Wald    Score         F     HC3
+feature                                                 
+MedInc     1.51e+04 1.863e+04 1.24e+04 1.862e+04    6216
+HouseAge      828.9     838.2    819.7       838   639.9
+AveRooms        561     565.2    556.7     565.1   200.7
+AveBedrms     480.1     483.2      477     483.1   92.66
+Population  0.01615   0.01615  0.01615   0.01614 0.01351
+AveOccup       2438      2520     2359      2519   94.55
+Latitude       4706      5017     4420      5016    4075
+Longitude      4354      4619     4108      4618    3516
+--- Row 18397 removed: p-values ---
+              GLRT_p    Wald_p   Score_p       F_p     HC3_p
+feature                                                     
+MedInc      0.00e+00  0.00e+00  0.00e+00  0.00e+00  0.00e+00
+HouseAge   2.78e-182 2.61e-184 2.75e-180 3.09e-182 3.52e-141
+AveRooms   5.19e-124 6.15e-125 4.29e-123 5.58e-124  1.47e-45
+AveBedrms  2.05e-106 4.30e-107 9.65e-106 2.18e-106  6.21e-22
+Population  8.99e-01  8.99e-01  8.99e-01  8.99e-01  9.07e-01
+AveOccup    0.00e+00  0.00e+00  0.00e+00  0.00e+00  2.39e-22
+Latitude    0.00e+00  0.00e+00  0.00e+00  0.00e+00  0.00e+00
+Longitude   0.00e+00  0.00e+00  0.00e+00  0.00e+00  0.00e+00
+
+=== AveOccup and Population, both scenarios (p-values) ===
+                               GLRT_p   Wald_p  Score_p      F_p    HC3_p
+feature    scenario                                                      
+Population Full data         6.76e-06 6.74e-06 6.78e-06 6.77e-06 3.40e-01
+AveOccup   Full data         7.31e-34 6.31e-34 8.47e-34 7.45e-34 9.42e-01
+Population Row 18397 removed 8.99e-01 8.99e-01 8.99e-01 8.99e-01 9.07e-01
+AveOccup   Row 18397 removed 0.00e+00 0.00e+00 0.00e+00 0.00e+00 2.39e-22
+
+Saved full_vs_row_removed.csv

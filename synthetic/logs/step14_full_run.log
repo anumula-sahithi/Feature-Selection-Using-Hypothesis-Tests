@@ -1,0 +1,64 @@
+Completed: A: homoscedastic, n=50 (8 s)
+Completed: A: homoscedastic, n=100 (11 s)
+Completed: A: homoscedastic, n=200 (23 s)
+Completed: A: homoscedastic, n=500 (95 s)
+Completed: A: homoscedastic, n=1000 (156 s)
+Completed: A: homoscedastic, n=2000 (11 s)
+Completed: A: homoscedastic, n=5000 (19 s)
+Completed: B: heteroscedastic (SD = 0.3 + X3^2), n=50 (3 s)
+Completed: B: heteroscedastic (SD = 0.3 + X3^2), n=100 (4 s)
+Completed: B: heteroscedastic (SD = 0.3 + X3^2), n=200 (7 s)
+Completed: B: heteroscedastic (SD = 0.3 + X3^2), n=500 (45 s)
+Completed: B: heteroscedastic (SD = 0.3 + X3^2), n=1000 (51 s)
+Completed: B: heteroscedastic (SD = 0.3 + X3^2), n=2000 (4 s)
+Completed: B: heteroscedastic (SD = 0.3 + X3^2), n=5000 (7 s)
+
+Type-I error (%), asymptotic tests, 5000 reps:
+Method                                      GLRT   Wald  Score      F   HC3
+Scenario                             n                                     
+A: homoscedastic                     50     8.13   8.67   7.59   5.16  4.30
+                                     100    6.03   6.32   5.78   4.86  4.50
+                                     200    5.94   6.03   5.85   5.34  5.08
+                                     500    5.30   5.35   5.26   5.10  4.94
+                                     1000   5.28   5.32   5.24   5.16  5.06
+                                     2000   5.18   5.20   5.18   5.14  5.04
+                                     5000   4.78   4.79   4.78   4.76  4.74
+B: heteroscedastic (SD = 0.3 + X3^2) 50    36.80  37.94  35.86  31.08  6.20
+                                     100   36.74  37.40  36.28  34.22  6.30
+                                     200   37.26  37.52  36.96  36.26  5.82
+                                     500   36.02  36.08  35.92  35.70  4.84
+                                     1000  35.36  35.38  35.28  35.02  4.96
+                                     2000  37.70  37.70  37.68  37.60  5.26
+                                     5000  35.72  35.72  35.72  35.72  5.28
+
+Type-I error (%), 1000 reps, same datasets:
+Method                                      GLRT   HC3  Permutation GLRT  Wild-bootstrap HC3
+Scenario                             n                                                      
+A: homoscedastic                     50     8.40  4.65              5.58                 NaN
+                                     100    6.82  4.90              5.55                 NaN
+                                     200    4.98  4.23              4.58                 NaN
+                                     500    5.25  5.08              5.12                 NaN
+                                     1000   5.03  4.95              4.72                 NaN
+B: heteroscedastic (SD = 0.3 + X3^2) 50    40.10  7.10               NaN                 6.7
+                                     100   33.20  5.40               NaN                 4.5
+                                     200   36.90  5.90               NaN                 5.9
+                                     500   38.60  6.00               NaN                 5.5
+                                     1000  36.90  4.60               NaN                 4.4
+
+KS distance to chi2(1):
+Statistic                                    GLRT    Wald   Score       F     HC3
+Scenario                             n                                           
+A: homoscedastic                     50    0.0552  0.0588  0.0525  0.0152  0.0421
+                                     100   0.0275  0.0283  0.0266  0.0066  0.0256
+                                     200   0.0147  0.0157  0.0138  0.0072  0.0121
+                                     500   0.0122  0.0123  0.0122  0.0099  0.0072
+                                     1000  0.0100  0.0101  0.0099  0.0080  0.0065
+                                     2000  0.0042  0.0042  0.0042  0.0034  0.0038
+                                     5000  0.0056  0.0056  0.0057  0.0059  0.0064
+B: heteroscedastic (SD = 0.3 + X3^2) 50    0.3809  0.3847  0.3771  0.3408  0.0473
+                                     100   0.3746  0.3767  0.3726  0.3565  0.0422
+                                     200   0.3593  0.3604  0.3583  0.3510  0.0281
+                                     500   0.3521  0.3525  0.3517  0.3488  0.0124
+                                     1000  0.3459  0.3461  0.3457  0.3444  0.0081
+                                     2000  0.3622  0.3623  0.3621  0.3613  0.0226
+                                     5000  0.3509  0.3509  0.3508  0.3505  0.0111

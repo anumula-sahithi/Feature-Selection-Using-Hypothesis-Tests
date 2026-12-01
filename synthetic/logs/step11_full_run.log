@@ -1,0 +1,19 @@
+Completed Strong, n=100
+Completed Strong, n=200
+Completed Strong, n=500
+Completed Strong, n=1000
+Completed Weak, n=100
+Completed Weak, n=200
+Completed Weak, n=500
+Completed Weak, n=1000
+
+Summary:
+Signal    n  Permutation FA (%)  Asymptotic FA (%)  Permutation Power (%)  Asymptotic Power (%)  Perm Power X1 (beta=3.0) (%)  Perm Power X2 (beta=2.0) (%)  Perm Power X3 (beta=-1.0) (%)  Perm Power X4 (beta=0.5) (%)  Perm Power X1 (beta=0.3) (%)  Perm Power X2 (beta=0.2) (%)  Perm Power X3 (beta=-0.1) (%)  Perm Power X4 (beta=0.05) (%)
+Strong  100               4.725              5.950                 99.825                99.900                         100.0                         100.0                          100.0                          99.3                           NaN                           NaN                            NaN                            NaN
+Strong  200               5.125              5.900                100.000               100.000                         100.0                         100.0                          100.0                         100.0                           NaN                           NaN                            NaN                            NaN
+Strong  500               5.500              5.600                100.000               100.000                         100.0                         100.0                          100.0                         100.0                           NaN                           NaN                            NaN                            NaN
+Strong 1000               5.225              5.175                100.000               100.000                         100.0                         100.0                          100.0                         100.0                           NaN                           NaN                            NaN                            NaN
+  Weak  100               5.325              6.875                 38.175                41.075                           NaN                           NaN                            NaN                           NaN                          82.2                          49.1                           13.5                            7.9
+  Weak  200               5.925              6.250                 53.300                54.375                           NaN                           NaN                            NaN                           NaN                          98.6                          76.5                           27.1                           11.0
+  Weak  500               4.875              5.275                 70.075                70.375                           NaN                           NaN                            NaN                           NaN                         100.0                          99.3                           60.7                           20.3
+  Weak 1000               5.550              5.850                 79.500                79.575                           NaN                           NaN                            NaN                           NaN                         100.0                         100.0                           85.1                           32.9

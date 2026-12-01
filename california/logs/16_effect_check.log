@@ -1,0 +1,8 @@
+[PASS] every scenario/feature matched to step12r_sensitivity.csv
+[PASS] HC3 p-values match step12r_sensitivity.csv
+[PASS] cluster p-values match step12r_sensitivity.csv
+[PASS] partial R^2 equals t^2 / (t^2 + df) for every row
+[PASS] std_coef equals OLS on standardized data (row 18397 removed)
+[PASS] delta R^2 (Population, row 18397 removed) equals R^2 drop from Statsmodels
+
+ALL CHECKS PASSED

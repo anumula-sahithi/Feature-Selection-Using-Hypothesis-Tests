@@ -1,0 +1,6 @@
+has_row               False  True 
+test      feature                 
+HC3       AveOccup    0.845   0.00
+          Population  0.050   0.01
+classical AveOccup    1.000   0.00
+          Population  0.030   0.39

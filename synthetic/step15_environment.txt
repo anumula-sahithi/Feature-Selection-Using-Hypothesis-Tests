@@ -1,0 +1,8 @@
+Platform: Linux-6.8.0-138-generic-x86_64-with-glibc2.35
+Processor: x86_64
+Python: 3.10.12
+NumPy: 2.2.6, SciPy: 1.15.3, Statsmodels: 0.14.6
+CPU: 12th Gen Intel(R) Core(TM) i5-1240P
+BLAS/OpenMP: openblas 0.3.29, threads=1
+BLAS/OpenMP: openblas 0.3.28, threads=1
+Timing: single-threaded (threadpoolctl limit = 1); median of 5 runs after one warm-up run, or 1 run when the warm-up exceeds 2.0 s

@@ -1,0 +1,108 @@
+
+=== Part A: n = 100, 5 subsamples, B = 199 ===
+  1/5 subsamples done
+  2/5 subsamples done
+  3/5 subsamples done
+  4/5 subsamples done
+  5/5 subsamples done
+
+=== Part A: n = 500, 5 subsamples, B = 199 ===
+  1/5 subsamples done
+  2/5 subsamples done
+  3/5 subsamples done
+  4/5 subsamples done
+  5/5 subsamples done
+
+--- Part A: selection rate (%), alpha = 0.05; for the added columns this is the false-alarm rate ---
+n                                            100    500
+Noise_Normal      Asymptotic GLRT            0.0    0.0
+                  Exact F                    0.0    0.0
+                  Freedman-Lane GLRT         0.0    0.0
+                  Asymptotic HC3             0.0    0.0
+                  Freedman-Lane HC3          0.0    0.0
+                  Wild-bootstrap HC3 (raw)   0.0    0.0
+                  Marginal correlation      20.0    0.0
+Noise_ShuffledPop Asymptotic GLRT            0.0   40.0
+                  Exact F                    0.0   40.0
+                  Freedman-Lane GLRT         0.0   40.0
+                  Asymptotic HC3             0.0   40.0
+                  Freedman-Lane HC3          0.0   40.0
+                  Wild-bootstrap HC3 (raw)   0.0   20.0
+                  Marginal correlation       0.0   20.0
+AveRooms_copy     Asymptotic GLRT           20.0   40.0
+                  Exact F                   20.0   40.0
+                  Freedman-Lane GLRT        20.0   40.0
+                  Asymptotic HC3            20.0   20.0
+                  Freedman-Lane HC3         20.0   40.0
+                  Wild-bootstrap HC3 (raw)  20.0   40.0
+                  Marginal correlation      80.0  100.0
+AveRooms          Asymptotic GLRT           20.0    0.0
+                  Exact F                   20.0    0.0
+                  Freedman-Lane GLRT        20.0    0.0
+                  Asymptotic HC3            20.0    0.0
+                  Freedman-Lane HC3         20.0    0.0
+                  Wild-bootstrap HC3 (raw)  20.0    0.0
+                  Marginal correlation      80.0  100.0
+
+--- Part A: redundancy, partial F selection rate for AveRooms (%) ---
+     AveRooms_F_with_copy  AveRooms_F_without_copy  Joint_F_AveRooms_and_copy
+n                                                                            
+100                  20.0                     20.0                       40.0
+500                   0.0                     40.0                       40.0
+mean corr(AveRooms, copy) = 0.958
+
+--- Part A: full data (n = 37136), 5 draws, selection rate (%) ---
+                   GLRT_p   F_p  HC3_p  marginal_p
+feature                                           
+AveRooms_copy        20.0  20.0   20.0       100.0
+Noise_Normal          0.0   0.0    0.0         0.0
+Noise_ShuffledPop    20.0  20.0   40.0         0.0
+
+=== Part B: selection n = 200, 5 repetitions ===
+  1/5 repetitions done
+  2/5 repetitions done
+  3/5 repetitions done
+  4/5 repetitions done
+  5/5 repetitions done
+
+=== Part B: selection n = 1000, 5 repetitions ===
+  1/5 repetitions done
+  2/5 repetitions done
+  3/5 repetitions done
+  4/5 repetitions done
+  5/5 repetitions done
+
+--- Part B: naive vs tests (rates as fractions; excess = holdout MSE vs 8-feature model, %) ---
+                          false_alarm_added  keep_Population  power_other_7  excess_pct_mean  worse_than_ref_pct
+n_sel rule                                                                                                      
+200   HC3                            0.0000              0.2         0.6571           1.2585                60.0
+      HC3 + Holm                     0.0000              0.0         0.5429           4.9319               100.0
+      Keep all 11                    1.0000              1.0         1.0000           1.1772               100.0
+      Naive (validation)             0.4000              0.4         0.7714           4.2554                80.0
+      Partial F                      0.0667              0.0         0.7143           0.2396                40.0
+1000  HC3                            0.0000              0.0         0.9143           0.6494                60.0
+      HC3 + Holm                     0.0000              0.0         0.7429           3.4707               100.0
+      Keep all 11                    1.0000              1.0         1.0000           0.3135               100.0
+      Naive (validation)             0.4000              0.0         0.9143           1.0431                80.0
+      Partial F                      0.0000              0.0         0.9143           0.6494                60.0
+
+--- Part C: joint tests on the full cleaned data ---
+                                              0                         1
+design                                Real data        With AveRooms_copy
+pair                       AveRooms + AveBedrms  AveRooms + AveRooms_copy
+corr                                   0.174766                  0.958139
+VIF_AveRooms                           2.675062                 13.815591
+VIF_AveBedrms                          1.195739                       NaN
+classical_p_AveRooms                        0.0                       0.0
+classical_p_AveBedrms                       0.0                       NaN
+classical_joint_p                           0.0                       0.0
+HC3_p_AveRooms                              0.0                       0.0
+HC3_p_AveBedrms                             0.0                       NaN
+HC3_joint_p                                 0.0                       0.0
+cluster_p_AveRooms                          0.0                  0.000001
+cluster_p_AveBedrms                         0.0                       NaN
+cluster_joint_p                             0.0                       0.0
+VIF_AveRooms_copy                           NaN                 12.204403
+classical_p_AveRooms_copy                   NaN                  0.977549
+HC3_p_AveRooms_copy                         NaN                  0.977668
+cluster_p_AveRooms_copy                     NaN                  0.981067

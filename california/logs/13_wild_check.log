@@ -1,0 +1,11 @@
+[PASS] Full data: FWL HC3 equals statsmodels HC3 t^2 (all features)
+[PASS] Full data: restricted residuals equal the reduced-model fit
+[PASS] Full data: GLRT/Wald/Score/F/HC3 match full_vs_row_removed.csv
+[PASS] Row 18397 removed: FWL HC3 equals statsmodels HC3 t^2 (all features)
+[PASS] Row 18397 removed: restricted residuals equal the reduced-model fit
+[PASS] Row 18397 removed: GLRT/Wald/Score/F/HC3 match full_vs_row_removed.csv
+[PASS] bootstrap T* equals explicit HC3 refits on Y* (both scalings)
+[PASS] p-values identical for chunk sizes 37 and 99
+[PASS] p-values lie in [1/(B+1), 1] on the 1/(B+1) grid
+
+ALL CHECKS PASSED

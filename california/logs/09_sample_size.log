@@ -1,0 +1,62 @@
+
+Fraction of subsamples selecting each feature: reject
+n                     200    500    1000   5000   37137
+test      feature                                      
+HC3       AveBedrms    0.20   0.28   0.70   1.00    1.0
+          AveOccup     0.92   0.82   0.84   0.72    0.0
+          AveRooms     0.34   0.50   0.76   1.00    1.0
+          HouseAge     0.54   0.88   0.98   1.00    1.0
+          Latitude     0.96   1.00   1.00   1.00    1.0
+          Longitude    0.96   1.00   1.00   1.00    1.0
+          MedInc       1.00   1.00   1.00   1.00    1.0
+          Population   0.16   0.00   0.06   0.02    0.0
+classical AveBedrms    0.34   0.48   0.88   1.00    1.0
+          AveOccup     0.96   1.00   0.94   0.82    1.0
+          AveRooms     0.44   0.64   0.88   1.00    1.0
+          HouseAge     0.62   0.96   1.00   1.00    1.0
+          Latitude     1.00   1.00   1.00   1.00    1.0
+          Longitude    1.00   1.00   1.00   1.00    1.0
+          MedInc       1.00   1.00   1.00   1.00    1.0
+          Population   0.10   0.02   0.08   0.06    1.0
+
+Fraction of subsamples selecting each feature: BH
+n                     200    500    1000   5000   37137
+test      feature                                      
+HC3       AveBedrms    0.16   0.26   0.60   0.98    1.0
+          AveOccup     0.92   0.78   0.84   0.72    0.0
+          AveRooms     0.28   0.44   0.76   1.00    1.0
+          HouseAge     0.48   0.82   0.98   1.00    1.0
+          Latitude     0.96   1.00   1.00   1.00    1.0
+          Longitude    0.96   1.00   1.00   1.00    1.0
+          MedInc       1.00   1.00   1.00   1.00    1.0
+          Population   0.12   0.00   0.04   0.02    0.0
+classical AveBedrms    0.28   0.44   0.88   1.00    1.0
+          AveOccup     0.92   1.00   0.94   0.82    1.0
+          AveRooms     0.40   0.60   0.88   1.00    1.0
+          HouseAge     0.60   0.90   1.00   1.00    1.0
+          Latitude     1.00   1.00   1.00   1.00    1.0
+          Longitude    1.00   1.00   1.00   1.00    1.0
+          MedInc       1.00   1.00   1.00   1.00    1.0
+          Population   0.08   0.02   0.08   0.06    1.0
+
+Fraction of subsamples selecting each feature: Bonferroni
+n                     200    500    1000   5000   37137
+test      feature                                      
+HC3       AveBedrms    0.02   0.14   0.34   0.88    1.0
+          AveOccup     0.80   0.74   0.72   0.70    0.0
+          AveRooms     0.08   0.30   0.62   1.00    1.0
+          HouseAge     0.22   0.74   0.96   1.00    1.0
+          Latitude     0.96   1.00   1.00   1.00    1.0
+          Longitude    0.94   1.00   1.00   1.00    1.0
+          MedInc       1.00   1.00   1.00   1.00    1.0
+          Population   0.04   0.00   0.00   0.00    0.0
+classical AveBedrms    0.14   0.24   0.68   1.00    1.0
+          AveOccup     0.90   1.00   0.94   0.82    1.0
+          AveRooms     0.16   0.42   0.76   1.00    1.0
+          HouseAge     0.32   0.80   0.96   1.00    1.0
+          Latitude     1.00   1.00   1.00   1.00    1.0
+          Longitude    1.00   1.00   1.00   1.00    1.0
+          MedInc       1.00   1.00   1.00   1.00    1.0
+          Population   0.02   0.00   0.02   0.00    1.0
+
+Saved sample_size_results.csv and sample_size_selection.png

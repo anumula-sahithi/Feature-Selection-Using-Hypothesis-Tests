@@ -1,0 +1,3 @@
+scenario,n,data_file,data_md5,LM,LM_p,F,F_p,aux_regressors
+Full data,37137,train.csv,3ab897df5c8d4683d8a34eafcef1826e,5875.427923263818,0.0,872.2485524699259,0.0,8
+Row 18397 removed,37136,train.csv,3ab897df5c8d4683d8a34eafcef1826e,2228.7829758431467,0.0,296.31417439717563,0.0,8

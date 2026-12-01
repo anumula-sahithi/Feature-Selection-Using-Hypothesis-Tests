@@ -1,0 +1,130 @@
+
+=== Part A: n = 100, 200 subsamples, B = 999 ===
+  40/200 subsamples done
+  80/200 subsamples done
+  120/200 subsamples done
+  160/200 subsamples done
+  200/200 subsamples done
+
+=== Part A: n = 500, 200 subsamples, B = 999 ===
+  40/200 subsamples done
+  80/200 subsamples done
+  120/200 subsamples done
+  160/200 subsamples done
+  200/200 subsamples done
+
+=== Part A: n = 2000, 200 subsamples, B = 999 ===
+  40/200 subsamples done
+  80/200 subsamples done
+  120/200 subsamples done
+  160/200 subsamples done
+  200/200 subsamples done
+
+--- Part A: selection rate (%), alpha = 0.05; for the added columns this is the false-alarm rate ---
+n                                           100    500    2000
+Noise_Normal      Asymptotic GLRT            7.0    6.5    3.5
+                  Exact F                    5.0    6.5    3.5
+                  Freedman-Lane GLRT         5.0    7.0    4.0
+                  Asymptotic HC3             6.0    6.5    4.5
+                  Freedman-Lane HC3          7.5    7.0    4.0
+                  Wild-bootstrap HC3 (raw)   7.0    6.0    4.0
+                  Marginal correlation       4.0    3.0    4.0
+Noise_ShuffledPop Asymptotic GLRT            7.0    6.5    6.0
+                  Exact F                    5.5    6.0    6.0
+                  Freedman-Lane GLRT         5.5    6.0    6.0
+                  Asymptotic HC3             3.5    3.5    5.5
+                  Freedman-Lane HC3          4.0    3.5    4.5
+                  Wild-bootstrap HC3 (raw)   2.5    5.5    5.0
+                  Marginal correlation       6.5    4.5    3.5
+AveRooms_copy     Asymptotic GLRT            7.5    5.5    4.5
+                  Exact F                    6.0    4.5    4.5
+                  Freedman-Lane GLRT         6.0    4.0    4.5
+                  Asymptotic HC3             5.5    5.5    4.5
+                  Freedman-Lane HC3          5.5    5.0    4.0
+                  Wild-bootstrap HC3 (raw)   6.0    5.0    4.0
+                  Marginal correlation      93.0  100.0  100.0
+AveRooms          Asymptotic GLRT           11.0   25.5   64.0
+                  Exact F                    9.0   25.0   63.5
+                  Freedman-Lane GLRT         8.0   23.5   63.0
+                  Asymptotic HC3             7.5   20.0   58.0
+                  Freedman-Lane HC3          8.5   21.0   57.5
+                  Wild-bootstrap HC3 (raw)   9.5   20.0   58.0
+                  Marginal correlation      93.5  100.0  100.0
+
+--- Part A: redundancy, partial F selection rate for AveRooms (%) ---
+      AveRooms_F_with_copy  AveRooms_F_without_copy  Joint_F_AveRooms_and_copy
+n                                                                             
+100                    9.0                     24.5                       20.0
+500                   25.0                     70.5                       65.5
+2000                  63.5                     99.5                       99.5
+mean corr(AveRooms, copy) = 0.958
+
+--- Part A: full data (n = 37136), 200 draws, selection rate (%) ---
+                   GLRT_p  F_p  HC3_p  marginal_p
+feature                                          
+AveRooms_copy         8.0  8.0    8.5       100.0
+Noise_Normal          4.0  4.0    4.0         2.0
+Noise_ShuffledPop     9.0  9.0    8.0         5.0
+
+=== Part B: selection n = 200, 100 repetitions ===
+  20/100 repetitions done
+  40/100 repetitions done
+  60/100 repetitions done
+  80/100 repetitions done
+  100/100 repetitions done
+
+=== Part B: selection n = 1000, 100 repetitions ===
+  20/100 repetitions done
+  40/100 repetitions done
+  60/100 repetitions done
+  80/100 repetitions done
+  100/100 repetitions done
+
+=== Part B: selection n = 5000, 100 repetitions ===
+  20/100 repetitions done
+  40/100 repetitions done
+  60/100 repetitions done
+  80/100 repetitions done
+  100/100 repetitions done
+
+--- Part B: naive vs tests (rates as fractions; excess = holdout MSE vs 8-feature model, %) ---
+                          false_alarm_added  keep_Population  power_other_7  excess_pct_mean  worse_than_ref_pct
+n_sel rule                                                                                                      
+200   HC3                            0.0267             0.07         0.6786           1.7845                71.0
+      HC3 + Holm                     0.0033             0.01         0.5714           3.6380                85.0
+      Keep all 11                    1.0000             1.00         1.0000           1.8726                95.0
+      Naive (validation)             0.3800             0.41         0.7443           8.2130                88.0
+      Partial F                      0.0400             0.06         0.7086           1.3896                70.0
+1000  HC3                            0.0367             0.04         0.8300           1.5915                83.0
+      HC3 + Holm                     0.0000             0.00         0.7329           2.9471                93.0
+      Keep all 11                    1.0000             1.00         1.0000           0.3248                95.0
+      Naive (validation)             0.4067             0.46         0.8871           1.6083                86.0
+      Partial F                      0.0400             0.03         0.8900           0.7088                76.0
+5000  HC3                            0.0567             0.07         0.9671           1.1719                46.0
+      HC3 + Holm                     0.0067             0.01         0.9371           1.8133                48.0
+      Keep all 11                    1.0000             1.00         1.0000           0.0564                78.0
+      Naive (validation)             0.3767             0.34         0.9514           0.7386                70.0
+      Partial F                      0.0600             0.07         0.9929           0.0331                31.0
+
+--- Part C: joint tests on the full cleaned data ---
+                                              0                         1
+design                                Real data        With AveRooms_copy
+pair                       AveRooms + AveBedrms  AveRooms + AveRooms_copy
+corr                                   0.174766                  0.958139
+VIF_AveRooms                           2.675062                 13.815591
+VIF_AveBedrms                          1.195739                       NaN
+classical_p_AveRooms                        0.0                       0.0
+classical_p_AveBedrms                       0.0                       NaN
+classical_joint_p                           0.0                       0.0
+HC3_p_AveRooms                              0.0                       0.0
+HC3_p_AveBedrms                             0.0                       NaN
+HC3_joint_p                                 0.0                       0.0
+cluster_p_AveRooms                          0.0                  0.000001
+cluster_p_AveBedrms                         0.0                       NaN
+cluster_joint_p                             0.0                       0.0
+VIF_AveRooms_copy                           NaN                 12.204403
+classical_p_AveRooms_copy                   NaN                  0.977549
+HC3_p_AveRooms_copy                         NaN                  0.977668
+cluster_p_AveRooms_copy                     NaN                  0.981067
+
+Saved step14_semisynthetic_pvalues.csv, step14_semisynthetic_rates.csv, step14_redundancy_subsamples.csv, step14_semisynthetic_fulldata.csv, step14_naive_vs_tests.csv, step14_naive_vs_tests_summary.csv, step14_joint_tests.csv, step14_semisynthetic.png, step14_naive_vs_tests.png

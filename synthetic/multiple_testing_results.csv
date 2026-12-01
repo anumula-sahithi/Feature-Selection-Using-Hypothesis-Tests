@@ -1,0 +1,13 @@
+n,Method,Null-feature rejection rate (%),Power (%)
+100,Uncorrected,4.475,99.85
+100,Bonferroni,0.475,99.375
+100,Benjamini-Hochberg,3.025,99.725
+200,Uncorrected,4.65,100.0
+200,Bonferroni,0.7,100.0
+200,Benjamini-Hochberg,3.125,100.0
+500,Uncorrected,5.3,100.0
+500,Bonferroni,0.7,100.0
+500,Benjamini-Hochberg,3.575,100.0
+1000,Uncorrected,4.8,100.0
+1000,Bonferroni,0.55,100.0
+1000,Benjamini-Hochberg,2.9,100.0

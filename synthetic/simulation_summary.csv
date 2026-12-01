@@ -1,0 +1,5 @@
+Test,False-alarm rate,Power
+GLRT,0.053,1.0
+Wald,0.0535,1.0
+Score,0.05225,1.0
+F-test,0.05125,1.0

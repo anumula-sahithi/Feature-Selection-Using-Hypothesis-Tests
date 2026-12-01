@@ -1,0 +1,9 @@
+beta (shared column),n,Test,Rejection (%),MC 95% CI low (%),MC 95% CI high (%)
+0.0,100,"Joint F {X1, X2} (df = 1)",4.2,2.95673567733969,5.443264322660311
+0.0,100,Individual F for X1 (non-identifiable),0.0,0.0,0.0
+0.0,500,"Joint F {X1, X2} (df = 1)",4.8,3.4750631954693088,6.124936804530692
+0.0,500,Individual F for X1 (non-identifiable),0.0,0.0,0.0
+0.2,100,"Joint F {X1, X2} (df = 1)",48.8,45.701860542841885,51.89813945715812
+0.2,100,Individual F for X1 (non-identifiable),0.0,0.0,0.0
+0.2,500,"Joint F {X1, X2} (df = 1)",99.4,98.92134247733895,99.87865752266104
+0.2,500,Individual F for X1 (non-identifiable),0.0,0.0,0.0

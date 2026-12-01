@@ -1,0 +1,55 @@
+Part,n,p or K,Method,Model fits,Newton iterations (total),Median runtime (s),Timed runs,Max |p-value difference| vs GLRT
+B1 backward (test every feature),1000,8,GLRT,9,45,0.002897994010709226,5,0.0
+B1 backward (test every feature),1000,8,Score,8,40,0.0032407859689556062,5,0.0003424320427009367
+B1 backward (test every feature),1000,8,Wald,1,5,0.0003524000057950616,5,0.0008194441452644002
+B1 backward (test every feature),1000,16,GLRT,17,98,0.014305669988971204,5,0.0
+B1 backward (test every feature),1000,16,Score,16,92,0.009353241010103375,5,0.0002953922745531079
+B1 backward (test every feature),1000,16,Wald,1,6,0.000455666973721236,5,0.0006864457332881116
+B1 backward (test every feature),1000,32,GLRT,33,165,0.024027400999329984,5,0.0
+B1 backward (test every feature),1000,32,Score,32,160,0.0269055450335145,5,0.00035957630989327805
+B1 backward (test every feature),1000,32,Wald,1,5,0.0008634589612483978,5,0.0007990741359172882
+B1 backward (test every feature),1000,64,GLRT,65,389,0.15909340203506872,5,0.0
+B1 backward (test every feature),1000,64,Score,64,383,0.16381946904584765,5,0.0004874977337808034
+B1 backward (test every feature),1000,64,Wald,1,6,0.0021022509899921715,5,0.0009505023788543843
+"B2 forward screening (K candidates, shared base model)",1000,8,GLRT,9,45,0.0031370740034617484,5,0.0
+"B2 forward screening (K candidates, shared base model)",1000,8,Score,1,5,0.00037025799974799156,5,0.0002143240052066009
+"B2 forward screening (K candidates, shared base model)",1000,8,Wald,8,40,0.002764464996289462,5,0.0005003199794719453
+"B2 forward screening (K candidates, shared base model)",1000,16,GLRT,17,85,0.006699217017740011,5,0.0
+"B2 forward screening (K candidates, shared base model)",1000,16,Score,1,5,0.000537090003490448,5,0.00035852576581163476
+"B2 forward screening (K candidates, shared base model)",1000,16,Wald,16,80,0.005439652013592422,5,0.0007941225450129319
+"B2 forward screening (K candidates, shared base model)",1000,32,GLRT,33,165,0.01070186501601711,5,0.0
+"B2 forward screening (K candidates, shared base model)",1000,32,Score,1,5,0.0004921280196867883,5,0.00027261376962572914
+"B2 forward screening (K candidates, shared base model)",1000,32,Wald,32,160,0.009399075992405415,5,0.0007041777382521264
+"B2 forward screening (K candidates, shared base model)",1000,64,GLRT,65,325,0.018793987983372062,5,0.0
+"B2 forward screening (K candidates, shared base model)",1000,64,Score,1,5,0.0005259619792923331,5,0.00032701852223047945
+"B2 forward screening (K candidates, shared base model)",1000,64,Wald,64,320,0.01912592095322907,5,0.0008183487127042532
+"B2 forward screening (K candidates, shared base model)",1000,128,GLRT,129,774,0.04113457101630047,5,0.0
+"B2 forward screening (K candidates, shared base model)",1000,128,Score,1,6,0.0008885060087777674,5,0.0004798485300725325
+"B2 forward screening (K candidates, shared base model)",1000,128,Wald,128,768,0.041092308005318046,5,0.000923585705086119
+B1 backward (test every feature),10000,8,GLRT,9,45,0.01692308101337403,5,0.0
+B1 backward (test every feature),10000,8,Score,8,40,0.016894790984224528,5,1.6865728360404564e-05
+B1 backward (test every feature),10000,8,Wald,1,5,0.0018324340344406664,5,4.2948145045740294e-05
+B1 backward (test every feature),10000,16,GLRT,17,85,0.055508306017145514,5,0.0
+B1 backward (test every feature),10000,16,Score,16,80,0.07124362798640504,5,1.7429581773281688e-05
+B1 backward (test every feature),10000,16,Wald,1,5,0.004166662984061986,5,5.567182415694427e-05
+B1 backward (test every feature),10000,32,GLRT,33,165,0.28341054799966514,5,0.0
+B1 backward (test every feature),10000,32,Score,32,160,0.2688425909727812,5,4.0760856806501544e-05
+B1 backward (test every feature),10000,32,Wald,1,5,0.007189033960457891,5,8.744223030315856e-05
+B1 backward (test every feature),10000,64,GLRT,65,325,1.2054128349991515,5,0.0
+B1 backward (test every feature),10000,64,Score,64,320,1.379417504009325,5,4.123359554614875e-05
+B1 backward (test every feature),10000,64,Wald,1,5,0.018819360004272312,5,8.731726419369812e-05
+"B2 forward screening (K candidates, shared base model)",10000,8,GLRT,9,45,0.027317494968883693,5,0.0
+"B2 forward screening (K candidates, shared base model)",10000,8,Score,1,5,0.00473184697329998,5,1.736239342703394e-05
+"B2 forward screening (K candidates, shared base model)",10000,8,Wald,8,40,0.020882746030110866,5,4.122895772440405e-05
+"B2 forward screening (K candidates, shared base model)",10000,16,GLRT,17,85,0.03905900300014764,5,0.0
+"B2 forward screening (K candidates, shared base model)",10000,16,Score,1,5,0.004328200011514127,5,3.2607606977916315e-05
+"B2 forward screening (K candidates, shared base model)",10000,16,Wald,16,80,0.037096123036462814,5,7.840988343575661e-05
+"B2 forward screening (K candidates, shared base model)",10000,32,GLRT,33,165,0.07615245797205716,5,0.0
+"B2 forward screening (K candidates, shared base model)",10000,32,Score,1,5,0.004652802017517388,5,3.3501088017098835e-05
+"B2 forward screening (K candidates, shared base model)",10000,32,Wald,32,160,0.08837260899599642,5,8.053183811969344e-05
+"B2 forward screening (K candidates, shared base model)",10000,64,GLRT,65,325,0.18054758297512308,5,0.0
+"B2 forward screening (K candidates, shared base model)",10000,64,Score,1,5,0.006727147032506764,5,5.486837592913463e-05
+"B2 forward screening (K candidates, shared base model)",10000,64,Wald,64,320,0.14896564098307863,5,8.906843386768948e-05
+"B2 forward screening (K candidates, shared base model)",10000,128,GLRT,129,645,0.34072158101480454,5,0.0
+"B2 forward screening (K candidates, shared base model)",10000,128,Score,1,5,0.010343405010644346,5,5.573382622839351e-05
+"B2 forward screening (K candidates, shared base model)",10000,128,Wald,128,640,0.3013447629637085,5,0.00010172903358032781

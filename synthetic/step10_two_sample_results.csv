@@ -1,0 +1,13 @@
+Distribution,n_per_group,Setting,Permutation rejection (%),Welch t-test rejection (%)
+Gaussian,30,Null,4.6,4.9
+Gaussian,30,Alternative,47.5,47.0
+Gaussian,50,Null,4.9,4.9
+Gaussian,50,Alternative,69.8,70.2
+Gaussian,100,Null,5.2,5.1
+Gaussian,100,Alternative,93.6,93.8
+Skewed,30,Null,5.0,5.1
+Skewed,30,Alternative,28.1,27.7
+Skewed,50,Null,6.0,5.7
+Skewed,50,Alternative,44.5,43.8
+Skewed,100,Null,4.8,4.8
+Skewed,100,Alternative,71.5,71.3

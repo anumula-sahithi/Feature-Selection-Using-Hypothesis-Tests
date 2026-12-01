@@ -1,0 +1,50 @@
+/home/hp/we/sdet_proj/step_1_data_setup.py:49: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+Number of rows: 37137
+Number of columns: 9
+Features: ['MedInc', 'HouseAge', 'AveRooms', 'AveBedrms', 'Population', 'AveOccup', 'Latitude', 'Longitude']
+Target: MedHouseVal
+Missing values:
+ MedInc         0
+HouseAge       0
+AveRooms       0
+AveBedrms      0
+Population     0
+AveOccup       0
+Latitude       0
+Longitude      0
+MedHouseVal    0
+dtype: int64
+
+Fraction with MedHouseVal >= 5.0: 5.0435%
+
+Minimum values:
+MedInc           0.499900
+HouseAge         2.000000
+AveRooms         0.851064
+AveBedrms        0.500000
+Population       3.000000
+AveOccup         0.950000
+Latitude        32.550000
+Longitude     -124.350000
+MedHouseVal      0.149990
+dtype: float64
+
+Maximum values:
+MedInc            15.000100
+HouseAge          52.000000
+AveRooms          28.837607
+AveBedrms          5.873181
+Population     35682.000000
+AveOccup         502.990610
+Latitude          41.950000
+Longitude       -114.550000
+MedHouseVal        5.000010
+dtype: float64
+
+CHECKPOINT
+Target: MedHouseVal
+Number of predictors: 8
+Model: Gaussian linear regression
+Assumption: Y = X beta + epsilon,
+where epsilon ~ N(0, sigma^2 I).

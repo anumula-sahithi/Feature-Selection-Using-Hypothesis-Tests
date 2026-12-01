@@ -1,0 +1,16 @@
+Nominal significance level: 0.05
+Repetitions per setting: 2000
+Testing null features 3, 4, 5, 6, 7
+
+gaussian    n=  100 Type-I rates=[0.06  0.063 0.064 0.067 0.056]
+gaussian    n=  500 Type-I rates=[0.05  0.05  0.055 0.052 0.05 ]
+gaussian    n= 2000 Type-I rates=[0.046 0.046 0.05  0.047 0.048]
+heavy_tail  n=  100 Type-I rates=[0.066 0.056 0.07  0.06  0.059]
+heavy_tail  n=  500 Type-I rates=[0.05  0.051 0.046 0.059 0.053]
+heavy_tail  n= 2000 Type-I rates=[0.054 0.044 0.056 0.041 0.048]
+hetero      n=  100 Type-I rates=[0.27  0.054 0.06  0.056 0.07 ]
+hetero      n=  500 Type-I rates=[0.255 0.053 0.058 0.062 0.05 ]
+hetero      n= 2000 Type-I rates=[0.248 0.056 0.056 0.053 0.041]
+censored    n=  100 Type-I rates=[0.064 0.061 0.062 0.057 0.063]
+censored    n=  500 Type-I rates=[0.057 0.057 0.056 0.057 0.048]
+censored    n= 2000 Type-I rates=[0.062 0.048 0.052 0.041 0.048]

@@ -1,0 +1,97 @@
+n,feature,resampling,asymptotic,median_abs_diff,decision_disagreement
+100,AveBedrms,Freedman-Lane GLRT,Asymptotic GLRT,0.015389638806978048,0.05
+100,AveBedrms,Raw-shuffle GLRT,Asymptotic GLRT,0.013626856221222297,0.04
+100,AveBedrms,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.022784971909510746,0.06
+100,AveBedrms,Freedman-Lane HC3,Asymptotic HC3,0.01648398342563476,0.01
+100,AveOccup,Freedman-Lane GLRT,Asymptotic GLRT,0.0027694494771740357,0.03
+100,AveOccup,Raw-shuffle GLRT,Asymptotic GLRT,0.0024022443503871277,0.03
+100,AveOccup,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.0025989077014161276,0.025
+100,AveOccup,Freedman-Lane HC3,Asymptotic HC3,0.0021396075615965045,0.01
+100,AveRooms,Freedman-Lane GLRT,Asymptotic GLRT,0.011962988654746556,0.04
+100,AveRooms,Raw-shuffle GLRT,Asymptotic GLRT,0.0129018130143993,0.04
+100,AveRooms,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.013527537588402846,0.01
+100,AveRooms,Freedman-Lane HC3,Asymptotic HC3,0.01106772585961563,0.02
+100,HouseAge,Freedman-Lane GLRT,Asymptotic GLRT,0.009849084541660433,0.05
+100,HouseAge,Raw-shuffle GLRT,Asymptotic GLRT,0.010688744615951047,0.045
+100,HouseAge,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.006106425192663295,0.01
+100,HouseAge,Freedman-Lane HC3,Asymptotic HC3,0.008501338156962496,0.01
+100,Latitude,Freedman-Lane GLRT,Asymptotic GLRT,0.0009999759725509909,0.01
+100,Latitude,Raw-shuffle GLRT,Asymptotic GLRT,0.00099854056923321,0.005
+100,Latitude,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.0012803237588499526,0.01
+100,Latitude,Freedman-Lane HC3,Asymptotic HC3,0.0009998205940775521,0.0
+100,Longitude,Freedman-Lane GLRT,Asymptotic GLRT,0.0012667241508885895,0.015
+100,Longitude,Raw-shuffle GLRT,Asymptotic GLRT,0.0009999989491026777,0.02
+100,Longitude,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.0017120288165439388,0.04
+100,Longitude,Freedman-Lane HC3,Asymptotic HC3,0.001489555059090717,0.01
+100,MedInc,Freedman-Lane GLRT,Asymptotic GLRT,0.0009999999576518156,0.0
+100,MedInc,Raw-shuffle GLRT,Asymptotic GLRT,0.000999999953960575,0.0
+100,MedInc,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.0009999999853147106,0.005
+100,MedInc,Freedman-Lane HC3,Asymptotic HC3,0.0009999998500761977,0.005
+100,Population,Freedman-Lane GLRT,Asymptotic GLRT,0.01259182918449956,0.0
+100,Population,Raw-shuffle GLRT,Asymptotic GLRT,0.012882128117969292,0.0
+100,Population,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.03149466991112149,0.05
+100,Population,Freedman-Lane HC3,Asymptotic HC3,0.015538214089799038,0.01
+500,AveBedrms,Freedman-Lane GLRT,Asymptotic GLRT,0.0028149202936179896,0.025
+500,AveBedrms,Raw-shuffle GLRT,Asymptotic GLRT,0.003937567989169223,0.03
+500,AveBedrms,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.00937961900766734,0.105
+500,AveBedrms,Freedman-Lane HC3,Asymptotic HC3,0.006304837035550747,0.02
+500,AveOccup,Freedman-Lane GLRT,Asymptotic GLRT,0.0009999999077051657,0.0
+500,AveOccup,Raw-shuffle GLRT,Asymptotic GLRT,0.0009999999488468126,0.0
+500,AveOccup,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.000999999989055932,0.035
+500,AveOccup,Freedman-Lane HC3,Asymptotic HC3,0.0009999999925182062,0.025
+500,AveRooms,Freedman-Lane GLRT,Asymptotic GLRT,0.0016756417388900633,0.02
+500,AveRooms,Raw-shuffle GLRT,Asymptotic GLRT,0.0019522218458631008,0.02
+500,AveRooms,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.0035092634217176143,0.025
+500,AveRooms,Freedman-Lane HC3,Asymptotic HC3,0.0031609444218038563,0.03
+500,HouseAge,Freedman-Lane GLRT,Asymptotic GLRT,0.0009993223542337979,0.02
+500,HouseAge,Raw-shuffle GLRT,Asymptotic GLRT,0.0009991513683010006,0.015
+500,HouseAge,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.0014366117132853869,0.02
+500,HouseAge,Freedman-Lane HC3,Asymptotic HC3,0.000999698826651984,0.02
+500,Latitude,Freedman-Lane GLRT,Asymptotic GLRT,0.000999999999998145,0.0
+500,Latitude,Raw-shuffle GLRT,Asymptotic GLRT,0.000999999999998145,0.0
+500,Latitude,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.0009999999999893419,0.0
+500,Latitude,Freedman-Lane HC3,Asymptotic HC3,0.0009999999999893419,0.0
+500,Longitude,Freedman-Lane GLRT,Asymptotic GLRT,0.0009999999999585015,0.0
+500,Longitude,Raw-shuffle GLRT,Asymptotic GLRT,0.0009999999999585015,0.0
+500,Longitude,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.0009999999996183869,0.0
+500,Longitude,Freedman-Lane HC3,Asymptotic HC3,0.0009999999996183869,0.0
+500,MedInc,Freedman-Lane GLRT,Asymptotic GLRT,0.001,0.0
+500,MedInc,Raw-shuffle GLRT,Asymptotic GLRT,0.001,0.0
+500,MedInc,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.001,0.0
+500,MedInc,Freedman-Lane HC3,Asymptotic HC3,0.001,0.0
+500,Population,Freedman-Lane GLRT,Asymptotic GLRT,0.007971057717290475,0.005
+500,Population,Raw-shuffle GLRT,Asymptotic GLRT,0.008762243147523385,0.005
+500,Population,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.011579039589345391,0.01
+500,Population,Freedman-Lane HC3,Asymptotic HC3,0.009340804434720119,0.01
+2000,AveBedrms,Freedman-Lane GLRT,Asymptotic GLRT,0.0009999491648488264,0.0
+2000,AveBedrms,Raw-shuffle GLRT,Asymptotic GLRT,0.0009999650278498715,0.0
+2000,AveBedrms,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.001573263490862702,0.02
+2000,AveBedrms,Freedman-Lane HC3,Asymptotic HC3,0.0014367856560079675,0.02
+2000,AveOccup,Freedman-Lane GLRT,Asymptotic GLRT,0.001,0.0
+2000,AveOccup,Raw-shuffle GLRT,Asymptotic GLRT,0.001,0.0
+2000,AveOccup,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.0009999999999999985,0.0
+2000,AveOccup,Freedman-Lane HC3,Asymptotic HC3,0.0009999999999999423,0.0
+2000,AveRooms,Freedman-Lane GLRT,Asymptotic GLRT,0.0009999764966996203,0.0
+2000,AveRooms,Raw-shuffle GLRT,Asymptotic GLRT,0.0009999764966996203,0.0
+2000,AveRooms,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.0009989677881150631,0.005
+2000,AveRooms,Freedman-Lane HC3,Asymptotic HC3,0.0009990697336637825,0.0
+2000,HouseAge,Freedman-Lane GLRT,Asymptotic GLRT,0.00099999998716606,0.0
+2000,HouseAge,Raw-shuffle GLRT,Asymptotic GLRT,0.00099999998716606,0.0
+2000,HouseAge,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.0009999989028260958,0.0
+2000,HouseAge,Freedman-Lane HC3,Asymptotic HC3,0.0009999986975494802,0.0
+2000,Latitude,Freedman-Lane GLRT,Asymptotic GLRT,0.001,0.0
+2000,Latitude,Raw-shuffle GLRT,Asymptotic GLRT,0.001,0.0
+2000,Latitude,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.001,0.0
+2000,Latitude,Freedman-Lane HC3,Asymptotic HC3,0.001,0.0
+2000,Longitude,Freedman-Lane GLRT,Asymptotic GLRT,0.001,0.0
+2000,Longitude,Raw-shuffle GLRT,Asymptotic GLRT,0.001,0.0
+2000,Longitude,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.001,0.0
+2000,Longitude,Freedman-Lane HC3,Asymptotic HC3,0.001,0.0
+2000,MedInc,Freedman-Lane GLRT,Asymptotic GLRT,0.001,0.0
+2000,MedInc,Raw-shuffle GLRT,Asymptotic GLRT,0.001,0.0
+2000,MedInc,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.001,0.0
+2000,MedInc,Freedman-Lane HC3,Asymptotic HC3,0.001,0.0
+2000,Population,Freedman-Lane GLRT,Asymptotic GLRT,0.007988939582144527,0.005
+2000,Population,Raw-shuffle GLRT,Asymptotic GLRT,0.007835300821779634,0.015
+2000,Population,Wild-bootstrap HC3 (raw),Asymptotic HC3,0.00987990898084129,0.01
+2000,Population,Freedman-Lane HC3,Asymptotic HC3,0.007620343215881786,0.0

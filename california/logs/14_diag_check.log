@@ -1,0 +1,12 @@
+[PASS] Step 4 copy reproduces step_4_assumption.py exactly (reps=50)
+[PASS] Full data: Breusch-Pagan LM equals n * R^2 of e^2 on [1, X]
+[PASS] Full data: leverage equals row sums of Q^2 and sums to k = 9
+[PASS] Full data: White test ok; p-value valid if run
+[PASS] Row 18397 removed: Breusch-Pagan LM equals n * R^2 of e^2 on [1, X]
+[PASS] Row 18397 removed: leverage equals row sums of Q^2 and sums to k = 9
+[PASS] Row 18397 removed: White test ok; p-value valid if run
+[PASS] Full data: row 18397 has the highest leverage
+[PASS] Row-removed data: row 18397 absent
+[PASS] every California output carries scenario, n and data_md5
+
+ALL CHECKS PASSED

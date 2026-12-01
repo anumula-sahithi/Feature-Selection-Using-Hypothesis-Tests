@@ -1,0 +1,54 @@
+=== Population under each cleaning rule ===
+                                         n       coef    se_hc3  se_cluster  ci95_cluster_low  ci95_cluster_high    p_hc3  p_cluster  std_coef  effect_1sd  partial_r2  delta_r2
+scenario                                                                                                                                                                        
+Full data                            37137 -1.353e-05 1.418e-05   6.311e-06         -2.59e-05         -1.164e-06   0.3399      0.032  -0.01521    -0.01763   0.0005454 0.0002161
+Row 18397 removed                    37136  3.722e-07 3.202e-06   5.575e-06        -1.055e-05           1.13e-05   0.9075     0.9468 0.0004184   0.0004848   4.349e-07 1.619e-07
+Top-5 leverage removed               37132  3.966e-07 3.192e-06   5.567e-06        -1.051e-05          1.131e-05   0.9011     0.9432 0.0004459   0.0005166   4.942e-07 1.839e-07
+Trimmed 99.5th pct                   36446  8.957e-06 3.461e-06   7.089e-06        -4.938e-06          2.285e-05  0.00965     0.2064  0.008254    0.009493   0.0001696 6.142e-05
+Row 18397 and capped target removed  35263  9.785e-06 2.982e-06   4.681e-06         6.108e-07          1.896e-05 0.001034    0.03658   0.01333      0.0129   0.0004103 0.0001652
+
+=== Standardized coefficient, all features ===
+scenario    Full data  Row 18397 removed  Top-5 leverage removed  Trimmed 99.5th pct  Row 18397 and capped target removed
+feature                                                                                                                  
+AveBedrms      0.0902             0.0761                  0.0729              0.0523                               0.0857
+AveOccup      -0.0397             -0.163                  -0.162              -0.196                               -0.157
+AveRooms       -0.155             -0.123                  -0.121              -0.109                               -0.181
+HouseAge       0.0918              0.098                  0.0983               0.105                               0.0815
+Latitude       -0.734             -0.733                  -0.734              -0.725                               -0.775
+Longitude      -0.716             -0.694                  -0.696              -0.678                               -0.743
+MedInc          0.753              0.725                   0.725               0.716                                0.729
+Population    -0.0152           0.000418                0.000446             0.00825                               0.0133
+
+=== Partial R^2, all features ===
+scenario    Full data  Row 18397 removed  Top-5 leverage removed  Trimmed 99.5th pct  Row 18397 and capped target removed
+feature                                                                                                                  
+AveBedrms       0.017             0.0128                  0.0123             0.00691                               0.0146
+AveOccup      0.00395             0.0635                  0.0633              0.0886                               0.0555
+AveRooms       0.0225              0.015                  0.0147              0.0123                               0.0306
+HouseAge       0.0183             0.0221                  0.0222              0.0254                               0.0139
+Latitude        0.113              0.119                   0.119               0.118                                 0.12
+Longitude       0.111              0.111                   0.111               0.107                                0.115
+MedInc           0.34              0.334                   0.334                0.33                                0.327
+Population   0.000545           4.35e-07                4.94e-07             0.00017                              0.00041
+
+=== Change in R^2 when the feature is removed, all features ===
+scenario    Full data  Row 18397 removed  Top-5 leverage removed  Trimmed 99.5th pct  Row 18397 and capped target removed
+feature                                                                                                                  
+AveBedrms     0.00686            0.00484                 0.00464             0.00252                              0.00598
+AveOccup      0.00157             0.0253                  0.0252              0.0352                               0.0237
+AveRooms      0.00912            0.00567                 0.00555             0.00452                               0.0127
+HouseAge      0.00738             0.0084                 0.00843             0.00943                              0.00568
+Latitude       0.0505             0.0503                  0.0505              0.0485                               0.0551
+Longitude      0.0493             0.0463                  0.0465              0.0436                               0.0521
+MedInc          0.204              0.187                   0.186               0.178                                0.196
+Population   0.000216           1.62e-07                1.84e-07            6.14e-05                             0.000165
+
+=== Model R^2 per scenario ===
+scenario
+Full data                             0.6040
+Row 18397 removed                     0.6277
+Top-5 leverage removed                0.6279
+Trimmed 99.5th pct                    0.6379
+Row 18397 and capped target removed   0.5975
+
+Saved step13_effect_sizes.csv

@@ -1,0 +1,39 @@
+# Data: download from Kaggle (see README); not redistributed here
+train.csv
+test.csv
+
+# Backups and earlier drafts
+backup_*/
+synthetic/backup_*/
+*.before_*
+*.v1.tex
+california_discussion*.md
+
+# Bundles and superseded report versions
+*.zip
+California_Housing_Report.docx
+synthetic/Synthetic_Analysis_Report.docx
+
+# Private working notes and local tooling
+PROJECT_HANDOFF.md
+HANDOFF_california.md
+evaluation_QA.md
+report_builders/
+
+# Generated / temporary files
+__pycache__/
+*.pyc
+.~lock.*
+.venv/
+paper/main_preview.pdf
+
+# LaTeX build files
+*.aux
+*.out
+*.nav
+*.snm
+*.toc
+*.vrb
+*.fls
+*.fdb_latexmk
+*.synctex.gz

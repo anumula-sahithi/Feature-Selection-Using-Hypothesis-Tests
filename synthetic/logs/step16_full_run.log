@@ -1,0 +1,36 @@
+Completed: n=100
+Completed: n=300
+Completed: n=1000
+
+Selection results:
+ n (selection data)                     Rule  False-alarm rate per irrelevant feature (%)  FWER (%)  Power (mean % of relevant kept)  Mean features kept  Mean deployment MSE  Excess MSE over oracle (%)
+                100   Naive (training error)                                      100.000     100.0                          100.000              12.000                1.154                       9.439
+                100 Naive (validation error)                                       37.888      97.3                           69.150               5.797                1.175                      11.405
+                100                Partial F                                        4.512      31.3                           60.925               2.798                1.111                       5.354
+                100                     GLRT                                        6.700      41.7                           64.075               3.099                1.113                       5.532
+                100   Partial F + Bonferroni                                        0.500       3.9                           39.375               1.615                1.146                       8.605
+                100           Partial F + BH                                        1.312       9.6                           46.325               1.958                1.133                       7.385
+                100               Full model                                      100.000     100.0                          100.000              12.000                1.154                       9.439
+                100                   Oracle                                        0.000       0.0                          100.000               4.000                1.055                       0.000
+                300   Naive (training error)                                      100.000     100.0                          100.000              12.000                1.046                       2.808
+                300 Naive (validation error)                                       39.700      97.6                           82.450               6.474                1.058                       3.929
+                300                Partial F                                        5.238      34.1                           82.825               3.732                1.033                       1.448
+                300                     GLRT                                        5.688      36.4                           83.400               3.791                1.033                       1.453
+                300   Partial F + Bonferroni                                        0.450       3.5                           69.575               2.819                1.038                       1.956
+                300           Partial F + BH                                        1.950      13.7                           76.075               3.199                1.034                       1.556
+                300               Full model                                      100.000     100.0                          100.000              12.000                1.046                       2.808
+                300                   Oracle                                        0.000       0.0                          100.000               4.000                1.018                       0.000
+               1000   Naive (training error)                                      100.000     100.0                          100.000              12.000                1.013                       0.788
+               1000 Naive (validation error)                                       39.438      98.2                           93.375               6.890                1.015                       0.929
+               1000                Partial F                                        4.712      31.5                           97.325               4.270                1.008                       0.276
+               1000                     GLRT                                        4.850      32.3                           97.400               4.284                1.008                       0.278
+               1000   Partial F + Bonferroni                                        0.312       2.4                           90.700               3.653                1.009                       0.347
+               1000           Partial F + BH                                        1.725      12.3                           94.800               3.930                1.008                       0.256
+               1000               Full model                                      100.000     100.0                          100.000              12.000                1.013                       0.788
+               1000                   Oracle                                        0.000       0.0                          100.000               4.000                1.005                       0.000
+
+Do the naive rule's 'keep' decisions for irrelevant features hold up on deployment data?
+ n (selection data)  Irrelevant features kept by naive validation rule  Decision held up on deployment data (%)  Decision did NOT hold up (%)
+                100                                               3031                                    30.48                         69.52
+                300                                               3176                                    22.17                         77.83
+               1000                                               3155                                    25.45                         74.55

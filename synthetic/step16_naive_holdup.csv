@@ -1,0 +1,4 @@
+n (selection data),Irrelevant features kept by naive validation rule,Decision held up on deployment data (%),Decision did NOT hold up (%)
+100,3031,30.484988452655887,69.51501154734412
+300,3176,22.16624685138539,77.8337531486146
+1000,3155,25.45166402535658,74.54833597464342

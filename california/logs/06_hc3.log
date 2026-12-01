@@ -1,0 +1,36 @@
+PART A: type-I error on null features 3-7 (nominal 0.05)
+
+PART B1: heteroscedasticity tests on the full model
+Breusch-Pagan LM = 5875.4, p = 0.000e+00
+White LM = 8797.0, p = 0.000e+00
+
+PART B2: leverage
+mean leverage = 0.00024, max = 0.9257, rows with h > 10*mean: 91
+   id  leverage  MedInc  HouseAge  AveRooms  AveBedrms  Population   AveOccup  Latitude  Longitude
+18397  0.925700  7.2909      25.0  8.006250   1.062500       635.0 502.990610     34.05    -118.75
+ 4680  0.069526  1.6607      26.0 23.891566   5.873181       849.0   2.793651     38.96    -122.64
+27682  0.051900  4.1667      17.0 28.756143   5.035714      1503.0   9.534286     35.62    -116.97
+ 3340  0.035389  6.2547      25.0 21.397436   4.461538       181.0   2.769231     37.35    -120.57
+ 3056  0.028958  1.7188      17.0 21.805654   4.038462       102.0   2.441558     39.14    -116.90
+24379  0.026011  5.7376      17.0 28.837607   3.117119       531.0   2.320755     34.26    -118.75
+29137  0.020986  3.0625      13.0 15.272727   3.727960       728.0   2.795970     37.97    -120.30
+21844  0.019665  5.1321      25.0  5.495103   1.048966     35682.0   2.495103     34.02    -118.14
+20184  0.019515  3.6413      22.0  4.937677   1.045658     35682.0   2.769424     34.29    -118.75
+24290  0.019468  1.9688      23.0  3.285714   1.082729     35682.0   2.590476     34.08    -118.29
+
+PART B3: HC3 after trimming extreme rows
+rows kept: 36446 of 37137
+
+PART B4: geographic cluster-robust (0.5-degree cells)
+number of clusters: 179
+
+Wald statistics (chi-square, 1 df) and p-values by covariance estimator
+            classical_t2      HC3  HC3_trimmed  cluster      HC3_p  HC3_trimmed_p  cluster_p
+MedInc         1.915e+04    645.2         8490     1133 2.504e-142              0 1.895e-248
+HouseAge           692.1    158.2        778.3    25.11  2.833e-36     2.791e-171  5.405e-07
+AveRooms           855.3    22.49        269.9    62.85  2.111e-06      1.173e-60  2.229e-15
+AveBedrms          643.1    34.79          201    79.35  3.664e-09      1.239e-45  5.192e-19
+Population         20.26   0.9109        6.698    4.598     0.3399        0.00965      0.032
+AveOccup           147.4 0.005325         3257   0.8495     0.9418              0     0.3567
+Latitude            4733     3907         4037    64.28          0              0  1.079e-15
+Longitude           4623    855.8         3548    82.94 3.948e-188              0  8.462e-20

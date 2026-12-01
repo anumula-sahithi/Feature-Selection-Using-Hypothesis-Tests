@@ -1,0 +1,85 @@
+feature,n,method,rate
+AveRooms,100,Asymptotic GLRT,0.11
+AveRooms,100,Asymptotic HC3,0.075
+AveRooms,100,Exact F,0.09
+AveRooms,100,Freedman-Lane GLRT,0.08
+AveRooms,100,Freedman-Lane HC3,0.085
+AveRooms,100,Marginal correlation,0.935
+AveRooms,100,Wild-bootstrap HC3 (raw),0.095
+AveRooms,500,Asymptotic GLRT,0.255
+AveRooms,500,Asymptotic HC3,0.2
+AveRooms,500,Exact F,0.25
+AveRooms,500,Freedman-Lane GLRT,0.235
+AveRooms,500,Freedman-Lane HC3,0.21
+AveRooms,500,Marginal correlation,1.0
+AveRooms,500,Wild-bootstrap HC3 (raw),0.2
+AveRooms,2000,Asymptotic GLRT,0.64
+AveRooms,2000,Asymptotic HC3,0.58
+AveRooms,2000,Exact F,0.635
+AveRooms,2000,Freedman-Lane GLRT,0.63
+AveRooms,2000,Freedman-Lane HC3,0.575
+AveRooms,2000,Marginal correlation,1.0
+AveRooms,2000,Wild-bootstrap HC3 (raw),0.58
+AveRooms_copy,100,Asymptotic GLRT,0.075
+AveRooms_copy,100,Asymptotic HC3,0.055
+AveRooms_copy,100,Exact F,0.06
+AveRooms_copy,100,Freedman-Lane GLRT,0.06
+AveRooms_copy,100,Freedman-Lane HC3,0.055
+AveRooms_copy,100,Marginal correlation,0.93
+AveRooms_copy,100,Wild-bootstrap HC3 (raw),0.06
+AveRooms_copy,500,Asymptotic GLRT,0.055
+AveRooms_copy,500,Asymptotic HC3,0.055
+AveRooms_copy,500,Exact F,0.045
+AveRooms_copy,500,Freedman-Lane GLRT,0.04
+AveRooms_copy,500,Freedman-Lane HC3,0.05
+AveRooms_copy,500,Marginal correlation,1.0
+AveRooms_copy,500,Wild-bootstrap HC3 (raw),0.05
+AveRooms_copy,2000,Asymptotic GLRT,0.045
+AveRooms_copy,2000,Asymptotic HC3,0.045
+AveRooms_copy,2000,Exact F,0.045
+AveRooms_copy,2000,Freedman-Lane GLRT,0.045
+AveRooms_copy,2000,Freedman-Lane HC3,0.04
+AveRooms_copy,2000,Marginal correlation,1.0
+AveRooms_copy,2000,Wild-bootstrap HC3 (raw),0.04
+Noise_Normal,100,Asymptotic GLRT,0.07
+Noise_Normal,100,Asymptotic HC3,0.06
+Noise_Normal,100,Exact F,0.05
+Noise_Normal,100,Freedman-Lane GLRT,0.05
+Noise_Normal,100,Freedman-Lane HC3,0.075
+Noise_Normal,100,Marginal correlation,0.04
+Noise_Normal,100,Wild-bootstrap HC3 (raw),0.07
+Noise_Normal,500,Asymptotic GLRT,0.065
+Noise_Normal,500,Asymptotic HC3,0.065
+Noise_Normal,500,Exact F,0.065
+Noise_Normal,500,Freedman-Lane GLRT,0.07
+Noise_Normal,500,Freedman-Lane HC3,0.07
+Noise_Normal,500,Marginal correlation,0.03
+Noise_Normal,500,Wild-bootstrap HC3 (raw),0.06
+Noise_Normal,2000,Asymptotic GLRT,0.035
+Noise_Normal,2000,Asymptotic HC3,0.045
+Noise_Normal,2000,Exact F,0.035
+Noise_Normal,2000,Freedman-Lane GLRT,0.04
+Noise_Normal,2000,Freedman-Lane HC3,0.04
+Noise_Normal,2000,Marginal correlation,0.04
+Noise_Normal,2000,Wild-bootstrap HC3 (raw),0.04
+Noise_ShuffledPop,100,Asymptotic GLRT,0.07
+Noise_ShuffledPop,100,Asymptotic HC3,0.035
+Noise_ShuffledPop,100,Exact F,0.055
+Noise_ShuffledPop,100,Freedman-Lane GLRT,0.055
+Noise_ShuffledPop,100,Freedman-Lane HC3,0.04
+Noise_ShuffledPop,100,Marginal correlation,0.065
+Noise_ShuffledPop,100,Wild-bootstrap HC3 (raw),0.025
+Noise_ShuffledPop,500,Asymptotic GLRT,0.065
+Noise_ShuffledPop,500,Asymptotic HC3,0.035
+Noise_ShuffledPop,500,Exact F,0.06
+Noise_ShuffledPop,500,Freedman-Lane GLRT,0.06
+Noise_ShuffledPop,500,Freedman-Lane HC3,0.035
+Noise_ShuffledPop,500,Marginal correlation,0.045
+Noise_ShuffledPop,500,Wild-bootstrap HC3 (raw),0.055
+Noise_ShuffledPop,2000,Asymptotic GLRT,0.06
+Noise_ShuffledPop,2000,Asymptotic HC3,0.055
+Noise_ShuffledPop,2000,Exact F,0.06
+Noise_ShuffledPop,2000,Freedman-Lane GLRT,0.06
+Noise_ShuffledPop,2000,Freedman-Lane HC3,0.045
+Noise_ShuffledPop,2000,Marginal correlation,0.035
+Noise_ShuffledPop,2000,Wild-bootstrap HC3 (raw),0.05

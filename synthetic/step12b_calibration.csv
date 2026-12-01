@@ -1,0 +1,81 @@
+Scenario,rho,Heteroscedastic,n,Method,Type-I error (%),MC 95% CI low (%),MC 95% CI high (%)
+Independent_Homoscedastic,0.0,False,50,Asymptotic GLRT,7.1,5.508183131135996,8.691816868864002
+Independent_Homoscedastic,0.0,False,50,Raw-shuffle GLRT,4.3,3.0426787140909446,5.557321285909055
+Independent_Homoscedastic,0.0,False,50,Freedman-Lane GLRT,5.0,3.6491632222951584,6.350836777704842
+Independent_Homoscedastic,0.0,False,50,Asymptotic HC3,3.5999999999999996,2.445362020371753,4.754637979628247
+Independent_Homoscedastic,0.0,False,50,Raw-shuffle HC3,4.3999999999999995,3.128807400902601,5.671192599097399
+Independent_Homoscedastic,0.0,False,50,Freedman-Lane HC3,4.5,3.2151157250553646,5.784884274944635
+Independent_Homoscedastic,0.0,False,50,Wild-bootstrap HC3 (raw),4.5,3.2151157250553646,5.784884274944635
+Independent_Homoscedastic,0.0,False,50,Wild-bootstrap HC3 (leverage-adjusted),4.5,3.2151157250553646,5.784884274944635
+Independent_Homoscedastic,0.0,False,200,Asymptotic GLRT,4.6,3.3015980036983925,5.898401996301607
+Independent_Homoscedastic,0.0,False,200,Raw-shuffle GLRT,4.3,3.0426787140909446,5.557321285909055
+Independent_Homoscedastic,0.0,False,200,Freedman-Lane GLRT,4.1000000000000005,2.870984660795481,5.32901533920452
+Independent_Homoscedastic,0.0,False,200,Asymptotic HC3,3.3000000000000003,2.1927994869943386,4.4072005130056615
+Independent_Homoscedastic,0.0,False,200,Raw-shuffle HC3,3.5999999999999996,2.445362020371753,4.754637979628247
+Independent_Homoscedastic,0.0,False,200,Freedman-Lane HC3,3.9,2.70008614309193,5.09991385690807
+Independent_Homoscedastic,0.0,False,200,Wild-bootstrap HC3 (raw),3.5000000000000004,2.3609212494300493,4.639078750569952
+Independent_Homoscedastic,0.0,False,200,Wild-bootstrap HC3 (leverage-adjusted),3.3000000000000003,2.1927994869943386,4.4072005130056615
+Correlated_Homoscedastic_rho0.5,0.5,False,50,Asymptotic GLRT,7.9,6.228141828981896,9.571858171018103
+Correlated_Homoscedastic_rho0.5,0.5,False,50,Raw-shuffle GLRT,5.800000000000001,4.35124309285512,7.24875690714488
+Correlated_Homoscedastic_rho0.5,0.5,False,50,Freedman-Lane GLRT,5.8999999999999995,4.43958296914888,7.36041703085112
+Correlated_Homoscedastic_rho0.5,0.5,False,50,Asymptotic HC3,4.0,2.7854324226293543,5.214567577370646
+Correlated_Homoscedastic_rho0.5,0.5,False,50,Raw-shuffle HC3,5.7,4.263024559708831,7.136975440291169
+Correlated_Homoscedastic_rho0.5,0.5,False,50,Freedman-Lane HC3,5.1,3.736439959517733,6.463560040482267
+Correlated_Homoscedastic_rho0.5,0.5,False,50,Wild-bootstrap HC3 (raw),5.3,3.9114261071156493,6.68857389288435
+Correlated_Homoscedastic_rho0.5,0.5,False,50,Wild-bootstrap HC3 (leverage-adjusted),5.4,3.999127791695474,6.800872208304526
+Correlated_Homoscedastic_rho0.5,0.5,False,200,Asymptotic GLRT,5.5,4.0869636947339245,6.9130363052660755
+Correlated_Homoscedastic_rho0.5,0.5,False,200,Raw-shuffle GLRT,4.9,3.562036179861354,6.2379638201386465
+Correlated_Homoscedastic_rho0.5,0.5,False,200,Freedman-Lane GLRT,4.5,3.2151157250553646,5.784884274944635
+Correlated_Homoscedastic_rho0.5,0.5,False,200,Asymptotic HC3,4.6,3.3015980036983925,5.898401996301607
+Correlated_Homoscedastic_rho0.5,0.5,False,200,Raw-shuffle HC3,4.8,3.4750631954693088,6.124936804530692
+Correlated_Homoscedastic_rho0.5,0.5,False,200,Freedman-Lane HC3,4.9,3.562036179861354,6.2379638201386465
+Correlated_Homoscedastic_rho0.5,0.5,False,200,Wild-bootstrap HC3 (raw),4.6,3.3015980036983925,5.898401996301607
+Correlated_Homoscedastic_rho0.5,0.5,False,200,Wild-bootstrap HC3 (leverage-adjusted),4.6,3.3015980036983925,5.898401996301607
+Correlated_Homoscedastic_rho0.9,0.9,False,50,Asymptotic GLRT,6.9,5.329074978237345,8.470925021762657
+Correlated_Homoscedastic_rho0.9,0.9,False,50,Raw-shuffle GLRT,4.5,3.2151157250553646,5.784884274944635
+Correlated_Homoscedastic_rho0.9,0.9,False,50,Freedman-Lane GLRT,4.7,3.3882488589675255,6.011751141032475
+Correlated_Homoscedastic_rho0.9,0.9,False,50,Asymptotic HC3,3.8,2.614953462517189,4.985046537482811
+Correlated_Homoscedastic_rho0.9,0.9,False,50,Raw-shuffle HC3,4.7,3.3882488589675255,6.011751141032475
+Correlated_Homoscedastic_rho0.9,0.9,False,50,Freedman-Lane HC3,4.6,3.3015980036983925,5.898401996301607
+Correlated_Homoscedastic_rho0.9,0.9,False,50,Wild-bootstrap HC3 (raw),4.3999999999999995,3.128807400902601,5.671192599097399
+Correlated_Homoscedastic_rho0.9,0.9,False,50,Wild-bootstrap HC3 (leverage-adjusted),4.2,2.95673567733969,5.443264322660311
+Correlated_Homoscedastic_rho0.9,0.9,False,200,Asymptotic GLRT,6.4,4.883005582080145,7.916994417919855
+Correlated_Homoscedastic_rho0.9,0.9,False,200,Raw-shuffle GLRT,6.0,4.528041304927342,7.471958695072657
+Correlated_Homoscedastic_rho0.9,0.9,False,200,Freedman-Lane GLRT,6.1,4.616615335120387,7.583384664879612
+Correlated_Homoscedastic_rho0.9,0.9,False,200,Asymptotic HC3,4.9,3.562036179861354,6.2379638201386465
+Correlated_Homoscedastic_rho0.9,0.9,False,200,Raw-shuffle HC3,5.7,4.263024559708831,7.136975440291169
+Correlated_Homoscedastic_rho0.9,0.9,False,200,Freedman-Lane HC3,5.5,4.0869636947339245,6.9130363052660755
+Correlated_Homoscedastic_rho0.9,0.9,False,200,Wild-bootstrap HC3 (raw),5.4,3.999127791695474,6.800872208304526
+Correlated_Homoscedastic_rho0.9,0.9,False,200,Wild-bootstrap HC3 (leverage-adjusted),5.4,3.999127791695474,6.800872208304526
+Independent_Heteroscedastic,0.0,True,50,Asymptotic GLRT,36.5,33.516064947087486,39.483935052912514
+Independent_Heteroscedastic,0.0,True,50,Raw-shuffle GLRT,31.7,28.815994699033997,34.584005300966005
+Independent_Heteroscedastic,0.0,True,50,Freedman-Lane GLRT,31.900000000000002,29.01115015551171,34.78884984448829
+Independent_Heteroscedastic,0.0,True,50,Asymptotic HC3,4.6,3.3015980036983925,5.898401996301607
+Independent_Heteroscedastic,0.0,True,50,Raw-shuffle HC3,9.4,7.5912268732646435,11.208773126735357
+Independent_Heteroscedastic,0.0,True,50,Freedman-Lane HC3,8.6,6.862285620707476,10.337714379292523
+Independent_Heteroscedastic,0.0,True,50,Wild-bootstrap HC3 (raw),3.9,2.70008614309193,5.09991385690807
+Independent_Heteroscedastic,0.0,True,50,Wild-bootstrap HC3 (leverage-adjusted),4.0,2.7854324226293543,5.214567577370646
+Independent_Heteroscedastic,0.0,True,200,Asymptotic GLRT,33.7,30.77026873314292,36.629731266857085
+Independent_Heteroscedastic,0.0,True,200,Raw-shuffle GLRT,32.1,29.206366826289138,34.99363317371086
+Independent_Heteroscedastic,0.0,True,200,Freedman-Lane GLRT,32.1,29.206366826289138,34.99363317371086
+Independent_Heteroscedastic,0.0,True,200,Asymptotic HC3,4.0,2.7854324226293543,5.214567577370646
+Independent_Heteroscedastic,0.0,True,200,Raw-shuffle HC3,5.4,3.999127791695474,6.800872208304526
+Independent_Heteroscedastic,0.0,True,200,Freedman-Lane HC3,5.6000000000000005,4.174930379244579,7.0250696207554215
+Independent_Heteroscedastic,0.0,True,200,Wild-bootstrap HC3 (raw),3.1,2.0257662153888476,4.174233784611152
+Independent_Heteroscedastic,0.0,True,200,Wild-bootstrap HC3 (leverage-adjusted),3.0,1.9426894495939235,4.0573105504060765
+Correlated_Heteroscedastic_rho0.5,0.5,True,50,Asymptotic GLRT,27.700000000000003,24.92626411927884,30.473735880721165
+Correlated_Heteroscedastic_rho0.5,0.5,True,50,Raw-shuffle GLRT,22.900000000000002,20.295640089388566,25.504359910611434
+Correlated_Heteroscedastic_rho0.5,0.5,True,50,Freedman-Lane GLRT,22.8,20.199647974600364,25.40035202539964
+Correlated_Heteroscedastic_rho0.5,0.5,True,50,Asymptotic HC3,5.6000000000000005,4.174930379244579,7.0250696207554215
+Correlated_Heteroscedastic_rho0.5,0.5,True,50,Raw-shuffle HC3,10.5,8.59996221090211,12.40003778909789
+Correlated_Heteroscedastic_rho0.5,0.5,True,50,Freedman-Lane HC3,9.2,7.408598599978218,10.99140140002178
+Correlated_Heteroscedastic_rho0.5,0.5,True,50,Wild-bootstrap HC3 (raw),5.8999999999999995,4.43958296914888,7.36041703085112
+Correlated_Heteroscedastic_rho0.5,0.5,True,50,Wild-bootstrap HC3 (leverage-adjusted),5.8999999999999995,4.43958296914888,7.36041703085112
+Correlated_Heteroscedastic_rho0.5,0.5,True,200,Asymptotic GLRT,23.5,20.87202808234182,26.127971917658176
+Correlated_Heteroscedastic_rho0.5,0.5,True,200,Raw-shuffle GLRT,22.8,20.199647974600364,25.40035202539964
+Correlated_Heteroscedastic_rho0.5,0.5,True,200,Freedman-Lane GLRT,22.5,19.911797921336127,25.088202078663873
+Correlated_Heteroscedastic_rho0.5,0.5,True,200,Asymptotic HC3,5.1,3.736439959517733,6.463560040482267
+Correlated_Heteroscedastic_rho0.5,0.5,True,200,Raw-shuffle HC3,6.2,4.705302406504915,7.694697593495086
+Correlated_Heteroscedastic_rho0.5,0.5,True,200,Freedman-Lane HC3,6.0,4.528041304927342,7.471958695072657
+Correlated_Heteroscedastic_rho0.5,0.5,True,200,Wild-bootstrap HC3 (raw),5.3,3.9114261071156493,6.68857389288435
+Correlated_Heteroscedastic_rho0.5,0.5,True,200,Wild-bootstrap HC3 (leverage-adjusted),5.2,3.8238622394542037,6.576137760545795

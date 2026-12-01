@@ -1,0 +1,50 @@
+
+=== full data: n = 37137 ===
+            classical_stat  HC3_stat  cluster_stat  classical_p      HC3_p  cluster_p  cluster_t_p
+MedInc           1.915e+04     645.2          1133            0 2.504e-142 1.895e-248    4.157e-79
+HouseAge             692.1     158.2         25.11   3.721e-151  2.833e-36  5.405e-07    1.297e-06
+AveRooms             855.3     22.49         62.85   6.606e-186  2.111e-06  2.229e-15     2.36e-13
+AveBedrms            643.1     34.79         79.35   1.126e-140  3.664e-09  5.192e-19    5.977e-16
+Population           20.26    0.9109         4.598    6.774e-06     0.3399      0.032      0.03336
+AveOccup             147.4  0.005325        0.8495    7.453e-34     0.9418     0.3567       0.3579
+Latitude              4733      3907         64.28            0          0  1.079e-15    1.383e-13
+Longitude             4623     855.8         82.94            0 3.948e-188  8.462e-20    1.719e-16
+Saved: influence_full_data_37137.csv
+
+=== drop row 18397 only: n = 37136 ===
+            classical_stat  HC3_stat  cluster_stat  classical_p      HC3_p  cluster_p  cluster_t_p
+MedInc           1.862e+04      6216         884.8            0          0 1.972e-194    5.603e-71
+HouseAge               838     639.9          30.9   3.088e-182 3.521e-141  2.722e-08    9.811e-08
+AveRooms             565.1     200.7         54.67   5.578e-124  1.473e-45  1.425e-13    5.376e-12
+AveBedrms            483.1     92.66         80.19   2.182e-106  6.215e-22  3.399e-19    4.461e-16
+Population         0.01614   0.01351      0.004457       0.8989     0.9075     0.9468       0.9468
+AveOccup              2519     94.55         22.06            0  2.387e-22  2.648e-06    5.273e-06
+Latitude              5016      4075         71.23            0          0  3.179e-17    1.077e-14
+Longitude             4618      3516         95.24            0          0  1.683e-22    2.722e-18
+Saved: influence_drop_row_18397_only_37136.csv
+
+=== drop top-5 leverage rows: n = 37132 ===
+            classical_stat  HC3_stat  cluster_stat  classical_p      HC3_p  cluster_p  cluster_t_p
+MedInc            1.86e+04      6308         883.1            0          0 4.715e-194    1.696e-70
+HouseAge             841.3     649.9         31.12   6.134e-183 2.376e-143  2.428e-08    9.021e-08
+AveRooms               554     206.9         53.53    1.32e-121   6.38e-47  2.548e-13    8.677e-12
+AveBedrms            462.9     94.08          90.8   4.688e-102  3.029e-22  1.587e-21    1.283e-17
+Population         0.01835   0.01544      0.005077       0.8923     0.9011     0.9432       0.9433
+AveOccup              2510     94.26         21.97            0   2.76e-22  2.765e-06    5.521e-06
+Latitude              5035      4109          71.6            0          0  2.639e-17    9.947e-15
+Longitude             4638      3530         95.77            0          0  1.289e-22    2.487e-18
+Saved: influence_drop_top-5_leverage_rows_37132.csv
+
+=== trimmed (99.5th pct): n = 36446 ===
+            classical_stat  HC3_stat  cluster_stat  classical_p      HC3_p  cluster_p  cluster_t_p
+MedInc           1.793e+04      8490         824.3            0          0 2.851e-181    6.535e-68
+HouseAge             949.4     778.3         37.21   8.087e-206 2.791e-171  1.062e-09     6.69e-09
+AveRooms             455.3     269.9          36.6   2.103e-100  1.173e-60  1.449e-09    8.642e-09
+AveBedrms            253.4       201         98.37    7.302e-57  1.239e-45   3.47e-23    1.166e-18
+Population           6.181     6.698         1.596      0.01292    0.00965     0.2064       0.2081
+AveOccup              3541      3257         51.29            0          0  7.976e-13    2.157e-11
+Latitude              4884      4037            75            0          0  4.709e-18    3.124e-15
+Longitude             4385      3548         97.93            0          0  4.341e-23    1.346e-18
+Saved: influence_trimmed_99.5th_pct_36446.csv
+
+All four scenarios completed!

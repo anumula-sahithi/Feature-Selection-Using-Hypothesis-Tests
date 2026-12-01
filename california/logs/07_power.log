@@ -1,0 +1,22 @@
+PART 1: KS test of null p-values vs Uniform(0,1), Gaussian errors
+  n=  100 GLRT  KS stat=0.0290  p=0.068  type-I=0.058
+  n=  100 HC3   KS stat=0.0352  p=0.014  type-I=0.042
+  n=  500 GLRT  KS stat=0.0196  p=0.422  type-I=0.052
+  n=  500 HC3   KS stat=0.0161  p=0.671  type-I=0.046
+  n= 2000 GLRT  KS stat=0.0207  p=0.356  type-I=0.059
+  n= 2000 HC3   KS stat=0.0220  p=0.282  type-I=0.055
+
+PART 2: power at alpha = 0.05 (Gaussian errors, tested feature 3)
+   n  effect  power_GLRT  power_HC3
+ 200   0.020       0.053      0.048
+ 200   0.050       0.098      0.087
+ 200   0.100       0.210      0.182
+ 200   0.300       0.885      0.865
+ 500   0.020       0.062      0.060
+ 500   0.050       0.133      0.129
+ 500   0.100       0.383      0.367
+ 500   0.300       0.999      0.999
+2000   0.020       0.110      0.109
+2000   0.050       0.380      0.376
+2000   0.100       0.917      0.916
+2000   0.300       1.000      1.000

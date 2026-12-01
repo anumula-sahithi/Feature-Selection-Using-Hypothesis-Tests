@@ -1,0 +1,12 @@
+[PASS] subsamples: distinct rows, correct size, row 18397 absent
+[PASS] asymptotic GLRT and HC3 p-values match Statsmodels (n=100, all features)
+[PASS] Freedman-Lane null GLRT equals explicit Statsmodels refits
+[PASS] nested p-hat(B=999) equals permutation_tests; values on the 1/(B+1) grid
+[PASS] wild-bootstrap p-values lie on the 1/(B+1) grid
+[PASS] Full data: F, HC3, cluster p-values match influence_full_data_37137.csv
+[PASS] Row 18397 removed: F, HC3, cluster p-values match influence_drop_row_18397_only_37136.csv
+[PASS] Top-5 leverage removed: F, HC3, cluster p-values match influence_drop_top-5_leverage_rows_37132.csv
+[PASS] Trimmed 99.5th pct: F, HC3, cluster p-values match influence_trimmed_99.5th_pct_36446.csv
+[PASS] capped scenario drops 1873 rows (5.04%) and keeps n = 35263
+
+ALL CHECKS PASSED

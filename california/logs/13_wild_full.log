@@ -1,0 +1,230 @@
+
+=== Full data: n = 37137 ===
+  MedInc     B=  999 seed=2026  raw p=0.0010  adj p=0.0010
+  MedInc     B=  999 seed=2027  raw p=0.0010  adj p=0.0010
+  MedInc     B=  999 seed=2028  raw p=0.0010  adj p=0.0010
+  MedInc     B= 9999 seed=2026  raw p=0.0001  adj p=0.0001
+  MedInc     B= 9999 seed=2027  raw p=0.0001  adj p=0.0001
+  MedInc     B= 9999 seed=2028  raw p=0.0001  adj p=0.0001
+  HouseAge   B=  999 seed=2026  raw p=0.0010  adj p=0.0010
+  HouseAge   B=  999 seed=2027  raw p=0.0010  adj p=0.0010
+  HouseAge   B=  999 seed=2028  raw p=0.0010  adj p=0.0010
+  HouseAge   B= 9999 seed=2026  raw p=0.0001  adj p=0.0001
+  HouseAge   B= 9999 seed=2027  raw p=0.0001  adj p=0.0001
+  HouseAge   B= 9999 seed=2028  raw p=0.0001  adj p=0.0001
+  AveRooms   B=  999 seed=2026  raw p=0.0010  adj p=0.0010
+  AveRooms   B=  999 seed=2027  raw p=0.0010  adj p=0.0010
+  AveRooms   B=  999 seed=2028  raw p=0.0010  adj p=0.0010
+  AveRooms   B= 9999 seed=2026  raw p=0.0001  adj p=0.0001
+  AveRooms   B= 9999 seed=2027  raw p=0.0002  adj p=0.0001
+  AveRooms   B= 9999 seed=2028  raw p=0.0001  adj p=0.0001
+  AveBedrms  B=  999 seed=2026  raw p=0.0010  adj p=0.0010
+  AveBedrms  B=  999 seed=2027  raw p=0.0010  adj p=0.0010
+  AveBedrms  B=  999 seed=2028  raw p=0.0010  adj p=0.0010
+  AveBedrms  B= 9999 seed=2026  raw p=0.0001  adj p=0.0001
+  AveBedrms  B= 9999 seed=2027  raw p=0.0001  adj p=0.0001
+  AveBedrms  B= 9999 seed=2028  raw p=0.0001  adj p=0.0001
+  Population B=  999 seed=2026  raw p=0.3350  adj p=0.4090
+  Population B=  999 seed=2027  raw p=0.3050  adj p=0.3790
+  Population B=  999 seed=2028  raw p=0.3570  adj p=0.4100
+  Population B= 9999 seed=2026  raw p=0.3366  adj p=0.3939
+  Population B= 9999 seed=2027  raw p=0.3338  adj p=0.3948
+  Population B= 9999 seed=2028  raw p=0.3355  adj p=0.4068
+  AveOccup   B=  999 seed=2026  raw p=0.9700  adj p=0.9690
+  AveOccup   B=  999 seed=2027  raw p=0.9720  adj p=0.9720
+  AveOccup   B=  999 seed=2028  raw p=0.9730  adj p=0.9730
+  AveOccup   B= 9999 seed=2026  raw p=0.9732  adj p=0.9731
+  AveOccup   B= 9999 seed=2027  raw p=0.9694  adj p=0.9693
+  AveOccup   B= 9999 seed=2028  raw p=0.9730  adj p=0.9729
+  Latitude   B=  999 seed=2026  raw p=0.0010  adj p=0.0010
+  Latitude   B=  999 seed=2027  raw p=0.0010  adj p=0.0010
+  Latitude   B=  999 seed=2028  raw p=0.0010  adj p=0.0010
+  Latitude   B= 9999 seed=2026  raw p=0.0001  adj p=0.0001
+  Latitude   B= 9999 seed=2027  raw p=0.0001  adj p=0.0001
+  Latitude   B= 9999 seed=2028  raw p=0.0001  adj p=0.0001
+  Longitude  B=  999 seed=2026  raw p=0.0010  adj p=0.0010
+  Longitude  B=  999 seed=2027  raw p=0.0010  adj p=0.0010
+  Longitude  B=  999 seed=2028  raw p=0.0010  adj p=0.0010
+  Longitude  B= 9999 seed=2026  raw p=0.0001  adj p=0.0001
+  Longitude  B= 9999 seed=2027  raw p=0.0001  adj p=0.0001
+  Longitude  B= 9999 seed=2028  raw p=0.0001  adj p=0.0001
+
+=== Row 18397 removed: n = 37136 ===
+  MedInc     B=  999 seed=2026  raw p=0.0010  adj p=0.0010
+  MedInc     B=  999 seed=2027  raw p=0.0010  adj p=0.0010
+  MedInc     B=  999 seed=2028  raw p=0.0010  adj p=0.0010
+  MedInc     B= 9999 seed=2026  raw p=0.0001  adj p=0.0001
+  MedInc     B= 9999 seed=2027  raw p=0.0001  adj p=0.0001
+  MedInc     B= 9999 seed=2028  raw p=0.0001  adj p=0.0001
+  HouseAge   B=  999 seed=2026  raw p=0.0010  adj p=0.0010
+  HouseAge   B=  999 seed=2027  raw p=0.0010  adj p=0.0010
+  HouseAge   B=  999 seed=2028  raw p=0.0010  adj p=0.0010
+  HouseAge   B= 9999 seed=2026  raw p=0.0001  adj p=0.0001
+  HouseAge   B= 9999 seed=2027  raw p=0.0001  adj p=0.0001
+  HouseAge   B= 9999 seed=2028  raw p=0.0001  adj p=0.0001
+  AveRooms   B=  999 seed=2026  raw p=0.0010  adj p=0.0010
+  AveRooms   B=  999 seed=2027  raw p=0.0010  adj p=0.0010
+  AveRooms   B=  999 seed=2028  raw p=0.0010  adj p=0.0010
+  AveRooms   B= 9999 seed=2026  raw p=0.0001  adj p=0.0001
+  AveRooms   B= 9999 seed=2027  raw p=0.0001  adj p=0.0001
+  AveRooms   B= 9999 seed=2028  raw p=0.0001  adj p=0.0001
+  AveBedrms  B=  999 seed=2026  raw p=0.0010  adj p=0.0010
+  AveBedrms  B=  999 seed=2027  raw p=0.0010  adj p=0.0010
+  AveBedrms  B=  999 seed=2028  raw p=0.0010  adj p=0.0010
+  AveBedrms  B= 9999 seed=2026  raw p=0.0001  adj p=0.0001
+  AveBedrms  B= 9999 seed=2027  raw p=0.0001  adj p=0.0001
+  AveBedrms  B= 9999 seed=2028  raw p=0.0001  adj p=0.0001
+  Population B=  999 seed=2026  raw p=0.9090  adj p=0.9100
+  Population B=  999 seed=2027  raw p=0.9070  adj p=0.9100
+  Population B=  999 seed=2028  raw p=0.9070  adj p=0.9050
+  Population B= 9999 seed=2026  raw p=0.9097  adj p=0.9092
+  Population B= 9999 seed=2027  raw p=0.9104  adj p=0.9101
+  Population B= 9999 seed=2028  raw p=0.9078  adj p=0.9098
+  AveOccup   B=  999 seed=2026  raw p=0.0010  adj p=0.0010
+  AveOccup   B=  999 seed=2027  raw p=0.0010  adj p=0.0010
+  AveOccup   B=  999 seed=2028  raw p=0.0010  adj p=0.0010
+  AveOccup   B= 9999 seed=2026  raw p=0.0001  adj p=0.0001
+  AveOccup   B= 9999 seed=2027  raw p=0.0001  adj p=0.0001
+  AveOccup   B= 9999 seed=2028  raw p=0.0001  adj p=0.0001
+  Latitude   B=  999 seed=2026  raw p=0.0010  adj p=0.0010
+  Latitude   B=  999 seed=2027  raw p=0.0010  adj p=0.0010
+  Latitude   B=  999 seed=2028  raw p=0.0010  adj p=0.0010
+  Latitude   B= 9999 seed=2026  raw p=0.0001  adj p=0.0001
+  Latitude   B= 9999 seed=2027  raw p=0.0001  adj p=0.0001
+  Latitude   B= 9999 seed=2028  raw p=0.0001  adj p=0.0001
+  Longitude  B=  999 seed=2026  raw p=0.0010  adj p=0.0010
+  Longitude  B=  999 seed=2027  raw p=0.0010  adj p=0.0010
+  Longitude  B=  999 seed=2028  raw p=0.0010  adj p=0.0010
+  Longitude  B= 9999 seed=2026  raw p=0.0001  adj p=0.0001
+  Longitude  B= 9999 seed=2027  raw p=0.0001  adj p=0.0001
+  Longitude  B= 9999 seed=2028  raw p=0.0001  adj p=0.0001
+
+=== p-values (wild = median over seeds at B=9999) ===
+                                   F_p     HC3_p  wild_raw_p  wild_leverage_adjusted_p  cluster_p
+feature    scenario                                                                              
+AveBedrms  Full data         1.13e-140  3.66e-09      0.0001                    0.0001   5.19e-19
+           Row 18397 removed 2.18e-106  6.21e-22      0.0001                    0.0001    3.4e-19
+AveOccup   Full data          7.45e-34     0.942       0.973                     0.973      0.357
+           Row 18397 removed         0  2.39e-22      0.0001                    0.0001   2.65e-06
+AveRooms   Full data         6.61e-186  2.11e-06      0.0001                    0.0001   2.23e-15
+           Row 18397 removed 5.58e-124  1.47e-45      0.0001                    0.0001   1.43e-13
+HouseAge   Full data         3.72e-151  2.83e-36      0.0001                    0.0001   5.41e-07
+           Row 18397 removed 3.09e-182 3.52e-141      0.0001                    0.0001   2.72e-08
+Latitude   Full data                 0         0      0.0001                    0.0001   1.08e-15
+           Row 18397 removed         0         0      0.0001                    0.0001   3.18e-17
+Longitude  Full data                 0 3.95e-188      0.0001                    0.0001   8.46e-20
+           Row 18397 removed         0         0      0.0001                    0.0001   1.68e-22
+MedInc     Full data                 0  2.5e-142      0.0001                    0.0001  1.89e-248
+           Row 18397 removed         0         0      0.0001                    0.0001  1.97e-194
+Population Full data          6.77e-06      0.34       0.336                     0.395      0.032
+           Row 18397 removed     0.899     0.907        0.91                      0.91      0.947
+
+=== Seed-to-seed range of wild-bootstrap p-values ===
+                                                       min  median    max
+feature    scenario          method            B                         
+AveBedrms  Full data         leverage_adjusted 999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+                             raw               999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+           Row 18397 removed leverage_adjusted 999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+                             raw               999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+AveOccup   Full data         leverage_adjusted 999  0.9690  0.9720 0.9730
+                                               9999 0.9693  0.9729 0.9731
+                             raw               999  0.9700  0.9720 0.9730
+                                               9999 0.9694  0.9730 0.9732
+           Row 18397 removed leverage_adjusted 999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+                             raw               999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+AveRooms   Full data         leverage_adjusted 999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+                             raw               999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0002
+           Row 18397 removed leverage_adjusted 999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+                             raw               999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+HouseAge   Full data         leverage_adjusted 999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+                             raw               999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+           Row 18397 removed leverage_adjusted 999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+                             raw               999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+Latitude   Full data         leverage_adjusted 999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+                             raw               999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+           Row 18397 removed leverage_adjusted 999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+                             raw               999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+Longitude  Full data         leverage_adjusted 999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+                             raw               999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+           Row 18397 removed leverage_adjusted 999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+                             raw               999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+MedInc     Full data         leverage_adjusted 999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+                             raw               999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+           Row 18397 removed leverage_adjusted 999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+                             raw               999  0.0010  0.0010 0.0010
+                                               9999 0.0001  0.0001 0.0001
+Population Full data         leverage_adjusted 999  0.3790  0.4090 0.4100
+                                               9999 0.3939  0.3948 0.4068
+                             raw               999  0.3050  0.3350 0.3570
+                                               9999 0.3338  0.3355 0.3366
+           Row 18397 removed leverage_adjusted 999  0.9050  0.9100 0.9100
+                                               9999 0.9092  0.9098 0.9101
+                             raw               999  0.9070  0.9070 0.9090
+                                               9999 0.9078  0.9097 0.9104
+
+=== Largest single-row share of the HC3 variance numerator ===
+                              hc3_top_row_id  hc3_top_row_share  hc3_top_row_leverage
+feature    scenario                                                                  
+AveBedrms  Full data                   18397              0.854                 0.926
+           Row 18397 removed           10711              0.516                 0.084
+AveOccup   Full data                   18397              1.000                 0.926
+           Row 18397 removed           10711              0.678                 0.084
+AveRooms   Full data                   18397              0.950                 0.926
+           Row 18397 removed           10711              0.280                 0.084
+HouseAge   Full data                   18397              0.725                 0.926
+           Row 18397 removed           10711              0.061                 0.084
+Latitude   Full data                   11128              0.033                 0.003
+           Row 18397 removed           11128              0.028                 0.004
+Longitude  Full data                   18397              0.770                 0.926
+           Row 18397 removed            4221              0.024                 0.049
+MedInc     Full data                   18397              0.924                 0.926
+           Row 18397 removed           10711              0.228                 0.084
+Population Full data                   18397              0.962                 0.926
+           Row 18397 removed           10711              0.258                 0.084
+
+=== Decisions at alpha = 0.05 (True = reject H0) ===
+                                F_p  HC3_p  wild_raw_p  wild_leverage_adjusted_p  cluster_p
+feature    scenario                                                                        
+AveBedrms  Full data           True   True        True                      True       True
+           Row 18397 removed   True   True        True                      True       True
+AveOccup   Full data           True  False       False                     False      False
+           Row 18397 removed   True   True        True                      True       True
+AveRooms   Full data           True   True        True                      True       True
+           Row 18397 removed   True   True        True                      True       True
+HouseAge   Full data           True   True        True                      True       True
+           Row 18397 removed   True   True        True                      True       True
+Latitude   Full data           True   True        True                      True       True
+           Row 18397 removed   True   True        True                      True       True
+Longitude  Full data           True   True        True                      True       True
+           Row 18397 removed   True   True        True                      True       True
+MedInc     Full data           True   True        True                      True       True
+           Row 18397 removed   True   True        True                      True       True
+Population Full data           True  False       False                     False       True
+           Row 18397 removed  False  False       False                     False      False
+
+Saved step10_wild_bootstrap_runs.csv, step10_final_comparison.csv

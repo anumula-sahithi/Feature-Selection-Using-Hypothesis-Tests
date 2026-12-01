@@ -1,0 +1,48 @@
+Completed: beta_3=0.2, Independent_Homoscedastic, n=50
+Completed: beta_3=0.2, Independent_Homoscedastic, n=200
+Completed: beta_3=0.2, Correlated_Homoscedastic_rho0.5, n=50
+Completed: beta_3=0.2, Correlated_Homoscedastic_rho0.5, n=200
+Completed: beta_3=0.2, Correlated_Homoscedastic_rho0.9, n=50
+Completed: beta_3=0.2, Correlated_Homoscedastic_rho0.9, n=200
+Completed: beta_3=0.2, Independent_Heteroscedastic, n=50
+Completed: beta_3=0.2, Independent_Heteroscedastic, n=200
+Completed: beta_3=0.2, Correlated_Heteroscedastic_rho0.5, n=50
+Completed: beta_3=0.2, Correlated_Heteroscedastic_rho0.5, n=200
+Completed: beta_3=0.5, Independent_Homoscedastic, n=50
+Completed: beta_3=0.5, Independent_Homoscedastic, n=200
+Completed: beta_3=0.5, Correlated_Homoscedastic_rho0.5, n=50
+Completed: beta_3=0.5, Correlated_Homoscedastic_rho0.5, n=200
+Completed: beta_3=0.5, Correlated_Homoscedastic_rho0.9, n=50
+Completed: beta_3=0.5, Correlated_Homoscedastic_rho0.9, n=200
+Completed: beta_3=0.5, Independent_Heteroscedastic, n=50
+Completed: beta_3=0.5, Independent_Heteroscedastic, n=200
+Completed: beta_3=0.5, Correlated_Heteroscedastic_rho0.5, n=50
+Completed: beta_3=0.5, Correlated_Heteroscedastic_rho0.5, n=200
+
+Power (%) at alpha = 5%, beta_3 = 0.2:
+Method                                 Asymptotic HC3  Permutation GLRT  Wild-bootstrap HC3 (leverage-adjusted)
+Scenario                          n                                                                            
+Correlated_Heteroscedastic_rho0.5 50              7.6               NaN                                     7.4
+                                  200            10.8               NaN                                    10.8
+Correlated_Homoscedastic_rho0.5   50             13.5              16.3                                    13.9
+                                  200            51.7              54.1                                    52.1
+Correlated_Homoscedastic_rho0.9   50              4.6               6.2                                     5.3
+                                  200            15.4              16.2                                    15.0
+Independent_Heteroscedastic       50              9.3               NaN                                     7.5
+                                  200            14.4               NaN                                    13.2
+Independent_Homoscedastic         50             20.6              24.4                                    23.0
+                                  200            74.9              76.6                                    75.2
+
+Power (%) at alpha = 5%, beta_3 = 0.5:
+Method                                 Asymptotic HC3  Permutation GLRT  Wild-bootstrap HC3 (leverage-adjusted)
+Scenario                          n                                                                            
+Correlated_Heteroscedastic_rho0.5 50             17.2               NaN                                    17.6
+                                  200            42.2               NaN                                    41.5
+Correlated_Homoscedastic_rho0.5   50             58.0              65.3                                    60.0
+                                  200            99.8              99.8                                    99.7
+Correlated_Homoscedastic_rho0.9   50             15.6              18.4                                    18.3
+                                  200            63.2              63.3                                    63.0
+Independent_Heteroscedastic       50             18.0               NaN                                    17.4
+                                  200            46.2               NaN                                    46.0
+Independent_Homoscedastic         50             82.8              86.5                                    83.5
+                                  200           100.0             100.0                                   100.0

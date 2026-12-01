@@ -1,0 +1,27 @@
+Quantity,Value,Valid statistical conclusion?
+Columns in full design (incl. intercept),5,fact
+Numerical rank of full design,4,fact
+Smallest singular value,1.58169e-15,fact (numerically zero)
+Condition number (largest / smallest singular value),2.09474e+16,fact (effectively infinite)
+np.linalg.inv(X'X),LinAlgError: Singular matrix,NO: no unique inverse exists
+Statsmodels df_model (rank-based),3,fact
+Statsmodels warnings raised during fit,0,fact
+Statsmodels coefficient X1 (pseudo-inverse),0.513742,NO: minimum-norm split of the total effect; any split b1 + b2 = const fits equally well
+Statsmodels classical p-value X1,1.45759e-86,NO: tests a non-identifiable coefficient
+Statsmodels HC3 p-value X1,2.86712e-112,NO: tests a non-identifiable coefficient
+Statsmodels coefficient X2 (pseudo-inverse),0.513742,NO: minimum-norm split of the total effect; any split b1 + b2 = const fits equally well
+Statsmodels classical p-value X2,1.45759e-86,NO: tests a non-identifiable coefficient
+Statsmodels HC3 p-value X2,2.86712e-112,NO: tests a non-identifiable coefficient
+Statsmodels coefficient X1 + X2,1.02748,YES: the total effect of the shared column is identifiable
+RSS0 - RSS1 when dropping X1,0,fact (zero up to rounding)
+Individual GLRT statistic for X1,0,"NO: rounding noise, not evidence; the hypothesis 'beta_j = 0' has no unique meaning here"
+Individual F statistic for X1,0,NO: same reason
+RSS0 - RSS1 when dropping X2,0,fact (zero up to rounding)
+Individual GLRT statistic for X2,0,"NO: rounding noise, not evidence; the hypothesis 'beta_j = 0' has no unique meaning here"
+Individual F statistic for X2,0,NO: same reason
+"Joint test {X1, X2}: numerator df from rank difference",1,fact (the two columns span one direction)
+Joint F (df = rank difference),591.166,YES
+Joint F p-value (df = rank difference),1.45759e-86,YES: tests whether the shared information matters
+Joint F with naive df = 2 (incorrect),295.583,NO: halves the statistic by counting a non-existent dimension
+Statsmodels compare_f_test: df_diff,1,fact
+Statsmodels compare_f_test: p-value,1.45759e-86,YES if df_diff = 1

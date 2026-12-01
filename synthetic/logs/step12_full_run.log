@@ -1,0 +1,24 @@
+Completed: Independent_Homoscedastic, n=50
+Completed: Independent_Homoscedastic, n=200
+Completed: Correlated_Homoscedastic_rho0.5, n=50
+Completed: Correlated_Homoscedastic_rho0.5, n=200
+Completed: Correlated_Homoscedastic_rho0.9, n=50
+Completed: Correlated_Homoscedastic_rho0.9, n=200
+Completed: Independent_Heteroscedastic, n=50
+Completed: Independent_Heteroscedastic, n=200
+Completed: Correlated_Heteroscedastic_rho0.5, n=50
+Completed: Correlated_Heteroscedastic_rho0.5, n=200
+
+Type-I error (%) at alpha = 5%, testing X3 (beta_3 = 0):
+Method                                 Asymptotic GLRT  Raw-shuffle GLRT  Freedman-Lane GLRT  Asymptotic HC3  Raw-shuffle HC3  Freedman-Lane HC3
+Scenario                          n                                                                                                             
+Correlated_Heteroscedastic_rho0.5 50              27.7              22.9                22.8             5.6             10.5                9.2
+                                  200             23.5              22.8                22.5             5.1              6.2                6.0
+Correlated_Homoscedastic_rho0.5   50               7.9               5.8                 5.9             4.0              5.7                5.1
+                                  200              5.5               4.9                 4.5             4.6              4.8                4.9
+Correlated_Homoscedastic_rho0.9   50               6.9               4.5                 4.7             3.8              4.7                4.6
+                                  200              6.4               6.0                 6.1             4.9              5.7                5.5
+Independent_Heteroscedastic       50              36.5              31.7                31.9             4.6              9.4                8.6
+                                  200             33.7              32.1                32.1             4.0              5.4                5.6
+Independent_Homoscedastic         50               7.1               4.3                 5.0             3.6              4.4                4.5
+                                  200              4.6               4.3                 4.1             3.3              3.6                3.9

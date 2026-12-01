@@ -1,0 +1,105 @@
+
+=== Part A: n = 100, 5 subsamples, B = 199 ===
+  1/5 subsamples done
+  2/5 subsamples done
+  3/5 subsamples done
+  4/5 subsamples done
+  5/5 subsamples done
+
+=== Part A: n = 500, 5 subsamples, B = 199 ===
+  1/5 subsamples done
+  2/5 subsamples done
+  3/5 subsamples done
+  4/5 subsamples done
+  5/5 subsamples done
+
+--- Selection rate (% of subsamples with p <= 0.05), n = 100 ---
+method      Asymptotic GLRT  Exact F  Raw-shuffle GLRT  Freedman-Lane GLRT  Asymptotic HC3  Raw-shuffle HC3  Freedman-Lane HC3  Wild-bootstrap HC3 (raw)  Wild-bootstrap HC3 (leverage-adjusted)
+feature                                                                                                                                                                                         
+AveBedrms              20.0     20.0              20.0                20.0            20.0             20.0               20.0                       0.0                                     0.0
+AveOccup               80.0     80.0              80.0                80.0            60.0             60.0               60.0                      60.0                                    60.0
+AveRooms               20.0     20.0              20.0                20.0            20.0             20.0               20.0                      20.0                                    20.0
+HouseAge               60.0     60.0              60.0                60.0            40.0             60.0               40.0                      40.0                                    40.0
+Latitude              100.0    100.0             100.0               100.0           100.0            100.0              100.0                     100.0                                   100.0
+Longitude             100.0    100.0             100.0               100.0           100.0            100.0              100.0                      80.0                                    80.0
+MedInc                100.0    100.0             100.0               100.0           100.0            100.0              100.0                     100.0                                   100.0
+Population              0.0      0.0               0.0                 0.0             0.0              0.0                0.0                       0.0                                     0.0
+
+--- Selection rate (% of subsamples with p <= 0.05), n = 500 ---
+method      Asymptotic GLRT  Exact F  Raw-shuffle GLRT  Freedman-Lane GLRT  Asymptotic HC3  Raw-shuffle HC3  Freedman-Lane HC3  Wild-bootstrap HC3 (raw)  Wild-bootstrap HC3 (leverage-adjusted)
+feature                                                                                                                                                                                         
+AveBedrms             100.0    100.0              80.0               100.0            40.0             40.0               80.0                      60.0                                    80.0
+AveOccup              100.0    100.0             100.0               100.0            80.0             80.0               80.0                      80.0                                    80.0
+AveRooms               80.0     80.0              80.0                80.0            40.0             40.0               40.0                      40.0                                    40.0
+HouseAge               80.0     80.0              80.0                80.0            80.0             80.0               80.0                      80.0                                    80.0
+Latitude              100.0    100.0             100.0               100.0           100.0            100.0              100.0                     100.0                                   100.0
+Longitude             100.0    100.0             100.0               100.0           100.0            100.0              100.0                     100.0                                   100.0
+MedInc                100.0    100.0             100.0               100.0           100.0            100.0              100.0                     100.0                                   100.0
+Population              0.0      0.0               0.0                 0.0             0.0              0.0                0.0                       0.0                                     0.0
+
+--- Resampling vs asymptotic: share of subsamples where the decision differs (%) ---
+n                         100                                                                            500                                                            
+resampling Freedman-Lane GLRT Freedman-Lane HC3 Raw-shuffle GLRT Wild-bootstrap HC3 (raw) Freedman-Lane GLRT Freedman-Lane HC3 Raw-shuffle GLRT Wild-bootstrap HC3 (raw)
+feature                                                                                                                                                                 
+AveBedrms                 0.0               0.0              0.0                     20.0                0.0              40.0             20.0                     20.0
+AveOccup                  0.0               0.0              0.0                      0.0                0.0               0.0              0.0                      0.0
+AveRooms                  0.0               0.0              0.0                      0.0                0.0               0.0              0.0                      0.0
+HouseAge                  0.0               0.0              0.0                     40.0                0.0               0.0              0.0                      0.0
+Latitude                  0.0               0.0              0.0                      0.0                0.0               0.0              0.0                      0.0
+Longitude                 0.0               0.0              0.0                     20.0                0.0               0.0              0.0                      0.0
+MedInc                    0.0               0.0              0.0                      0.0                0.0               0.0              0.0                      0.0
+Population                0.0               0.0              0.0                      0.0                0.0               0.0              0.0                      0.0
+
+=== Part B: p-hat vs B on one subsample of n = 200 ===
+B             99     199    499    999
+feature                               
+AveBedrms  0.0100 0.0050 0.0020 0.0010
+AveOccup   0.0200 0.0150 0.0320 0.0240
+AveRooms   0.1000 0.0900 0.1080 0.1170
+HouseAge   0.0800 0.0700 0.0600 0.0620
+Latitude   0.0100 0.0050 0.0020 0.0010
+Longitude  0.0100 0.0050 0.0020 0.0010
+MedInc     0.0100 0.0050 0.0020 0.0010
+Population 0.2400 0.2550 0.2440 0.2510
+asymptotic GLRT p: feature | AveBedrms     0.001166 | AveOccup       0.01917 | AveRooms        0.1046 | HouseAge       0.04444 | Latitude      1.02e-07 | Longitude    2.708e-07 | MedInc       1.033e-17 | Population      0.2652
+
+=== Part C: full-sample decisions under each cleaning rule ===
+
+--- F_p ---
+scenario    Full data  Row 18397 removed  Top-5 leverage removed  Trimmed 99.5th pct  Row 18397 and capped target removed
+feature                                                                                                                  
+AveBedrms   1.13e-140          2.18e-106               4.69e-102             7.3e-57                            3.77e-115
+AveOccup     7.45e-34                  0                       0                   0                                    0
+AveRooms    6.61e-186          5.58e-124               1.32e-121            2.1e-100                            2.72e-240
+HouseAge    3.72e-151          3.09e-182               6.13e-183           8.09e-206                            2.19e-109
+Latitude            0                  0                       0                   0                                    0
+Longitude           0                  0                       0                   0                                    0
+MedInc              0                  0                       0                   0                                    0
+Population   6.77e-06              0.899                   0.892              0.0129                             0.000143
+
+--- HC3_p ---
+scenario    Full data  Row 18397 removed  Top-5 leverage removed  Trimmed 99.5th pct  Row 18397 and capped target removed
+feature                                                                                                                  
+AveBedrms    3.66e-09           6.21e-22                3.03e-22            1.24e-45                             8.89e-26
+AveOccup        0.942           2.39e-22                2.76e-22                   0                             3.23e-20
+AveRooms     2.11e-06           1.47e-45                6.38e-47            1.17e-60                             2.71e-95
+HouseAge     2.83e-36          3.52e-141               2.38e-143           2.79e-171                             1.19e-85
+Latitude            0                  0                       0                   0                                    0
+Longitude   3.95e-188                  0                       0                   0                                    0
+MedInc       2.5e-142                  0                       0                   0                                    0
+Population       0.34              0.907                   0.901             0.00965                              0.00103
+
+--- cluster_p ---
+scenario    Full data  Row 18397 removed  Top-5 leverage removed  Trimmed 99.5th pct  Row 18397 and capped target removed
+feature                                                                                                                  
+AveBedrms    5.19e-19            3.4e-19                1.59e-21            3.47e-23                             7.53e-18
+AveOccup        0.357           2.65e-06                2.77e-06            7.98e-13                             4.25e-06
+AveRooms     2.23e-15           1.43e-13                2.55e-13            1.45e-09                             3.62e-11
+HouseAge     5.41e-07           2.72e-08                2.43e-08            1.06e-09                              1.4e-05
+Latitude     1.08e-15           3.18e-17                2.64e-17            4.71e-18                             2.35e-23
+Longitude    8.46e-20           1.68e-22                1.29e-22            4.34e-23                             5.19e-30
+MedInc      1.89e-248          1.97e-194               4.72e-194           2.85e-181                            1.09e-222
+Population      0.032              0.947                   0.943               0.206                               0.0366
+
+n per scenario: {'Full data': 37137, 'Row 18397 removed': 37136, 'Top-5 leverage removed': 37132, 'Trimmed 99.5th pct': 36446, 'Row 18397 and capped target removed': 35263}
+Bonferroni threshold for 8 features: 0.00625

@@ -1,0 +1,111 @@
+Platform: Linux-6.8.0-138-generic-x86_64-with-glibc2.35
+Processor: x86_64
+Python: 3.10.12
+NumPy: 2.2.6, SciPy: 1.15.3, Statsmodels: 0.14.6
+CPU: 12th Gen Intel(R) Core(TM) i5-1240P
+BLAS/OpenMP: openblas 0.3.29, threads=1
+BLAS/OpenMP: openblas 0.3.28, threads=1
+
+Part A: linear regression
+  linear n=1000, p=8: naive GLRT 0.0015 s, naive Score 0.0008 s, shared 0.00012 s
+  linear n=1000, p=16: naive GLRT 0.0033 s, naive Score 0.0036 s, shared 0.00021 s
+  linear n=1000, p=32: naive GLRT 0.0151 s, naive Score 0.0165 s, shared 0.00051 s
+  linear n=1000, p=64: naive GLRT 0.0924 s, naive Score 0.0938 s, shared 0.00143 s
+  linear n=1000, p=128: naive GLRT 0.7281 s, naive Score 0.8237 s, shared 0.00390 s
+  linear n=10000, p=8: naive GLRT 0.0094 s, naive Score 0.0092 s, shared 0.00079 s
+  linear n=10000, p=16: naive GLRT 0.0477 s, naive Score 0.0481 s, shared 0.00246 s
+  linear n=10000, p=32: naive GLRT 0.4248 s, naive Score 0.3576 s, shared 0.00877 s
+  linear n=10000, p=64: naive GLRT 2.0518 s, naive Score 1.9869 s, shared 0.02909 s
+  linear n=10000, p=128: naive GLRT 17.5892 s, naive Score 17.8981 s, shared 0.09599 s
+  linear n=100000, p=8: naive GLRT 0.1806 s, naive Score 0.1825 s, shared 0.02106 s
+  linear n=100000, p=16: naive GLRT 1.3665 s, naive Score 1.1032 s, shared 0.06534 s
+  linear n=100000, p=32: naive GLRT 6.7924 s, naive Score 8.2123 s, shared 0.24080 s
+  linear n=100000, p=64: naive GLRT 38.8067 s, naive Score 37.5348 s, shared 0.47482 s
+  linear n=100000, p=128: skipped (n p^3 above 3e+10)
+
+Part B: logistic regression
+  logistic backward n=1000, p=8: GLRT 0.003 s, Score 0.003 s, Wald 0.0004 s
+  logistic backward n=1000, p=16: GLRT 0.014 s, Score 0.009 s, Wald 0.0005 s
+  logistic backward n=1000, p=32: GLRT 0.024 s, Score 0.027 s, Wald 0.0009 s
+  logistic backward n=1000, p=64: GLRT 0.159 s, Score 0.164 s, Wald 0.0021 s
+  logistic forward n=1000, K=8: GLRT 0.003 s, Score 0.0004 s, Wald 0.003 s
+  logistic forward n=1000, K=16: GLRT 0.007 s, Score 0.0005 s, Wald 0.005 s
+  logistic forward n=1000, K=32: GLRT 0.011 s, Score 0.0005 s, Wald 0.009 s
+  logistic forward n=1000, K=64: GLRT 0.019 s, Score 0.0005 s, Wald 0.019 s
+  logistic forward n=1000, K=128: GLRT 0.041 s, Score 0.0009 s, Wald 0.041 s
+  logistic backward n=10000, p=8: GLRT 0.017 s, Score 0.017 s, Wald 0.0018 s
+  logistic backward n=10000, p=16: GLRT 0.056 s, Score 0.071 s, Wald 0.0042 s
+  logistic backward n=10000, p=32: GLRT 0.283 s, Score 0.269 s, Wald 0.0072 s
+  logistic backward n=10000, p=64: GLRT 1.205 s, Score 1.379 s, Wald 0.0188 s
+  logistic forward n=10000, K=8: GLRT 0.027 s, Score 0.0047 s, Wald 0.021 s
+  logistic forward n=10000, K=16: GLRT 0.039 s, Score 0.0043 s, Wald 0.037 s
+  logistic forward n=10000, K=32: GLRT 0.076 s, Score 0.0047 s, Wald 0.088 s
+  logistic forward n=10000, K=64: GLRT 0.181 s, Score 0.0067 s, Wald 0.149 s
+  logistic forward n=10000, K=128: GLRT 0.341 s, Score 0.0103 s, Wald 0.301 s
+
+Part C: resampling
+  resampling n=200, B=199 done
+  resampling n=200, B=999 done
+  resampling n=200, B=1999 done
+  resampling n=1000, B=199 done
+  resampling n=1000, B=999 done
+  resampling n=1000, B=1999 done
+  resampling n=5000, B=199 done
+  resampling n=5000, B=999 done
+  resampling n=5000, B=1999 done
+
+Part A summary (median runtime, s):
+Method      Naive GLRT (p+1 QR fits)  Naive Score (p restricted QR fits)  Shared QR, all 4 tests (1 fit)
+n      p                                                                                                
+1000   8                     0.00151                             0.00079                         0.00012
+       16                    0.00331                             0.00356                         0.00021
+       32                    0.01506                             0.01649                         0.00051
+       64                    0.09235                             0.09385                         0.00143
+       128                   0.72815                             0.82373                         0.00390
+10000  8                     0.00942                             0.00916                         0.00079
+       16                    0.04773                             0.04808                         0.00246
+       32                    0.42480                             0.35762                         0.00877
+       64                    2.05180                             1.98685                         0.02909
+       128                  17.58919                            17.89810                         0.09599
+100000 8                     0.18062                             0.18248                         0.02106
+       16                    1.36648                             1.10324                         0.06534
+       32                    6.79241                             8.21229                         0.24080
+       64                   38.80670                            37.53485                         0.47482
+
+Part B summary (median runtime, s):
+Method                                                                 GLRT   Score    Wald
+Part                                                   n     p or K                        
+B1 backward (test every feature)                       1000  8       0.0029  0.0032  0.0004
+                                                             16      0.0143  0.0094  0.0005
+                                                             32      0.0240  0.0269  0.0009
+                                                             64      0.1591  0.1638  0.0021
+                                                       10000 8       0.0169  0.0169  0.0018
+                                                             16      0.0555  0.0712  0.0042
+                                                             32      0.2834  0.2688  0.0072
+                                                             64      1.2054  1.3794  0.0188
+B2 forward screening (K candidates, shared base model) 1000  8       0.0031  0.0004  0.0028
+                                                             16      0.0067  0.0005  0.0054
+                                                             32      0.0107  0.0005  0.0094
+                                                             64      0.0188  0.0005  0.0191
+                                                             128     0.0411  0.0009  0.0411
+                                                       10000 8       0.0273  0.0047  0.0209
+                                                             16      0.0391  0.0043  0.0371
+                                                             32      0.0762  0.0047  0.0884
+                                                             64      0.1805  0.0067  0.1490
+                                                             128     0.3407  0.0103  0.3013
+
+Part C summary (median runtime, s):
+Method     Asymptotic HC3 (baseline)  Freedman-Lane GLRT  Freedman-Lane HC3  Raw-shuffle GLRT  Raw-shuffle HC3  Wild-bootstrap HC3
+n    B                                                                                                                            
+200  0                        0.0001                 NaN                NaN               NaN              NaN                 NaN
+     199                         NaN              0.0010             0.0015            0.0009           0.0011              0.0010
+     999                         NaN              0.0047             0.0050            0.0049           0.0063              0.0021
+     1999                        NaN              0.0076             0.0091            0.0094           0.0104              0.0049
+1000 0                        0.0003                 NaN                NaN               NaN              NaN                 NaN
+     199                         NaN              0.0049             0.0048            0.0055           0.0057              0.0022
+     999                         NaN              0.0223             0.0310            0.0234           0.0295              0.0154
+     1999                        NaN              0.0597             0.0620            0.0519           0.0849              0.0341
+5000 0                        0.0006                 NaN                NaN               NaN              NaN                 NaN
+     199                         NaN              0.0235             0.0325            0.0301           0.0319              0.0154
+     999                         NaN              0.1352             0.1626            0.1424           0.1965              0.1060
+     1999                        NaN              0.3152             0.5115            0.3526           0.6747              0.3567

@@ -1,0 +1,13 @@
+[PASS] row 18397 absent from the data used
+[PASS] AveRooms_copy correlation with AveRooms = 0.958 (expected ~0.96)
+[PASS] noise columns nearly uncorrelated with y and real features (|r| < 0.03)
+[PASS] ShuffledPop has exactly the Population values
+[PASS] augmented-data F and HC3 p-values match Statsmodels (all 11 columns)
+[PASS] imported permutation code gives the same asymptotic GLRT on augmented data
+[PASS] joint F (AveRooms, copy) matches Statsmodels f_test
+[PASS] naive validation decisions match explicit Statsmodels refits
+[PASS] train/validation split is disjoint and complete
+[PASS] holdout and selection pool are disjoint and cover the data
+[PASS] HC3 joint Wald statistic equals b' V^-1 b
+
+ALL CHECKS PASSED
