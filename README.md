@@ -1,4 +1,4 @@
-# Feature Selection Using Hypothesis Tests: When Do False-Alarm Guarantees Hold?
+# Feature Selection Using Hypothesis Tests
 
 **Authors:** Anumula Venkata Sai Sree Sahithi, Keerthi Seela, Vipin Akshay Sri Sai Madasu (IIIT Hyderabad)
 
